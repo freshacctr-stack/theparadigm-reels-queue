@@ -12,7 +12,6 @@ const TZ = 'Europe/Berlin';
 function getApiBase(env) {
   if (env.IG_API_HOST) return env.IG_API_HOST.replace(/\/+$/, '');
   const tok = env.IG_ACCESS_TOKEN || '';
-  // Instagram Login tokens start with IG... and use graph.instagram.com (no Facebook Page needed!)
   if (tok.startsWith('IG')) return DEFAULT_IG_GRAPH;
   return DEFAULT_FB_GRAPH;
 }
@@ -29,7 +28,6 @@ function loadEnv() {
 }
 
 function nowBerlinYmdHm() {
-  // Returns "YYYY-MM-DD HH:MM" in Europe/Berlin timezone (DST-safe)
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: TZ,
     year: 'numeric',
@@ -57,58 +55,14 @@ async function graphFetch(url, options = {}) {
   return data;
 }
 
-async function verifyToken(env) {
-  if (env.MAKE_WEBHOOK_URL && !env.IG_ACCESS_TOKEN) {
-    console.log(`MAKE.COM WEBHOOK MODE CONFIGURED: ${env.MAKE_WEBHOOK_URL.replace(/\/[^/]+$/, '/********')}`);
-    return;
-  }
-  if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) {
-    throw new Error('Missing IG_USER_ID or IG_ACCESS_TOKEN.');
-  }
-  const apiBase = getApiBase(env);
-  const fields = apiBase.includes('graph.instagram.com')
-    ? 'user_id,username,name,account_type,followers_count,media_count'
-    : 'id,username,name,followers_count,media_count';
-  const nodeId = apiBase.includes('graph.instagram.com') && env.IG_USER_ID === 'me' ? 'me' : encodeURIComponent(env.IG_USER_ID);
-  const url = `${apiBase}/${nodeId}?fields=${fields}&access_token=${encodeURIComponent(env.IG_ACCESS_TOKEN)}`;
-  const profile = await graphFetch(url);
-  console.log(`OFFICIAL META GRAPH API CONNECTION VERIFIED (${apiBase}):`);
-  console.log(JSON.stringify(profile, null, 2));
-}
-
-async function refreshToken(env) {
-  if (!env.IG_ACCESS_TOKEN) {
-    throw new Error('Missing IG_ACCESS_TOKEN for refresh.');
-  }
-  const apiBase = getApiBase(env);
-  let url;
-  if (apiBase.includes('graph.instagram.com')) {
-    url = `https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(env.IG_ACCESS_TOKEN)}`;
-  } else {
-    if (!env.META_APP_ID || !env.META_APP_SECRET) {
-      throw new Error('Missing META_APP_ID or META_APP_SECRET for Facebook token refresh.');
-    }
-    url = `${apiBase}/oauth/access_token?grant_type=fb_exchange_token&client_id=${encodeURIComponent(env.META_APP_ID)}&client_secret=${encodeURIComponent(env.META_APP_SECRET)}&fb_exchange_token=${encodeURIComponent(env.IG_ACCESS_TOKEN)}`;
-  }
-  const data = await graphFetch(url);
-  console.log(`Token refreshed! Expires in ~${Math.round((data.expires_in || 0) / 86400)} days.`);
-  if (fs.existsSync(ENV_PATH) && data.access_token) {
-    let raw = fs.readFileSync(ENV_PATH, 'utf8');
-    if (/^IG_ACCESS_TOKEN=/m.test(raw)) {
-      raw = raw.replace(/^IG_ACCESS_TOKEN=.*$/m, `IG_ACCESS_TOKEN=${data.access_token}`);
-    } else {
-      raw += `\nIG_ACCESS_TOKEN=${data.access_token}\n`;
-    }
-    fs.writeFileSync(ENV_PATH, raw, 'utf8');
-    console.log('Updated local .env with refreshed IG_ACCESS_TOKEN.');
-  }
-}
-
+// ============================================================================
+// INSTAGRAM OFFICIAL PUBLISHING (Make.com Webhook OR Direct Meta Graph API)
+// ============================================================================
 async function publishViaMakeWebhook(item, env) {
   if (!item.video_url) {
-    throw new Error(`Item ${item.id} has no public HTTPS video_url yet (status=${item.status}).`);
+    throw new Error(`Item ${item.id} has no public HTTPS video_url yet.`);
   }
-  console.log(`[Make.com] Sending Reel ${item.id} to official Make Webhook...`);
+  console.log(`[Instagram / Make.com] Sending Reel ${item.id} to official Make Webhook...`);
   const res = await fetch(env.MAKE_WEBHOOK_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -131,20 +85,15 @@ async function publishViaMakeWebhook(item, env) {
   return `make:${Date.now()}`;
 }
 
-async function publishReelOfficial(item, env) {
+async function publishInstagramOfficial(item, env) {
   if (env.MAKE_WEBHOOK_URL) {
     return await publishViaMakeWebhook(item, env);
   }
   const { IG_USER_ID, IG_ACCESS_TOKEN } = env;
   if (!IG_USER_ID || !IG_ACCESS_TOKEN) {
-    throw new Error('Missing IG_USER_ID or IG_ACCESS_TOKEN.');
-  }
-  if (!item.video_url) {
-    throw new Error(`Item ${item.id} has no public HTTPS video_url yet (status=${item.status}).`);
+    throw new Error('Missing MAKE_WEBHOOK_URL or IG_USER_ID/IG_ACCESS_TOKEN.');
   }
   const apiBase = getApiBase(env);
-
-  console.log(`[1/3] Creating official Instagram REELS container via ${apiBase} for ${item.id}...`);
   const createParams = {
     media_type: 'REELS',
     video_url: item.video_url,
@@ -153,48 +102,152 @@ async function publishReelOfficial(item, env) {
     access_token: IG_ACCESS_TOKEN,
   };
   if (item.cover_url) createParams.cover_url = item.cover_url;
-  const createBody = new URLSearchParams(createParams);
   const created = await graphFetch(`${apiBase}/${encodeURIComponent(IG_USER_ID)}/media`, {
     method: 'POST',
-    body: createBody,
+    body: new URLSearchParams(createParams),
   });
   const creationId = created.id;
-  console.log(`  Container created: ${creationId}`);
-
-  console.log(`[2/3] Polling Meta video ingestion status...`);
-  let ready = false;
   for (let attempt = 1; attempt <= 36; attempt++) {
     await sleep(5000);
-    const st = await graphFetch(
-      `${apiBase}/${encodeURIComponent(creationId)}?fields=status_code,status&access_token=${encodeURIComponent(IG_ACCESS_TOKEN)}`
-    );
-    console.log(`  Poll ${attempt}/36: ${st.status_code} ${st.status ? `(${st.status})` : ''}`);
-    if (st.status_code === 'FINISHED') {
-      ready = true;
-      break;
-    }
+    const st = await graphFetch(`${apiBase}/${encodeURIComponent(creationId)}?fields=status_code,status&access_token=${encodeURIComponent(IG_ACCESS_TOKEN)}`);
+    if (st.status_code === 'FINISHED') break;
     if (st.status_code === 'ERROR' || st.status_code === 'EXPIRED') {
       throw new Error(`Meta media processing failed: ${JSON.stringify(st)}`);
     }
+    if (attempt === 36) throw new Error('Timed out waiting for Meta video processing.');
   }
-  if (!ready) throw new Error('Timed out waiting for Meta video processing (3 minutes).');
-
-  console.log(`[3/3] Publishing Reel ${creationId} via official Meta Graph API...`);
-  const pubBody = new URLSearchParams({
-    creation_id: creationId,
-    access_token: IG_ACCESS_TOKEN,
-  });
   const pub = await graphFetch(`${apiBase}/${encodeURIComponent(IG_USER_ID)}/media_publish`, {
     method: 'POST',
-    body: pubBody,
+    body: new URLSearchParams({ creation_id: creationId, access_token: IG_ACCESS_TOKEN }),
   });
-  console.log(`  PUBLISHED! ig_media_id=${pub.id}`);
   return pub.id;
 }
 
-async function cleanupReleaseAsset(item, env) {
+// ============================================================================
+// YOUTUBE SHORTS OFFICIAL PUBLISHING (YouTube Data API v3 Resumable Upload!)
+// ============================================================================
+async function getYouTubeAccessToken(env) {
+  if (!env.YT_CLIENT_ID || !env.YT_CLIENT_SECRET || !env.YT_REFRESH_TOKEN) {
+    return null;
+  }
+  const res = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      client_id: env.YT_CLIENT_ID,
+      client_secret: env.YT_CLIENT_SECRET,
+      refresh_token: env.YT_REFRESH_TOKEN,
+      grant_type: 'refresh_token',
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.access_token) {
+    throw new Error(`YouTube OAuth refresh failed (${res.status}): ${JSON.stringify(data)}`);
+  }
+  return data.access_token;
+}
+
+async function verifyYouTube(env) {
+  const token = await getYouTubeAccessToken(env);
+  if (!token) {
+    console.log('YOUTUBE NOT CONFIGURED YET (missing YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN).');
+    return;
+  }
+  const res = await fetch('https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true', {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(`YouTube channel verify failed (${res.status}): ${JSON.stringify(data)}`);
+  const ch = (data.items || [])[0];
+  console.log('OFFICIAL YOUTUBE DATA API v3 CONNECTION VERIFIED:');
+  console.log(JSON.stringify({
+    channel_id: ch?.id,
+    title: ch?.snippet?.title,
+    custom_url: ch?.snippet?.customUrl,
+    video_count: ch?.statistics?.videoCount,
+  }, null, 2));
+}
+
+async function publishYouTubeShortOfficial(item, env) {
+  const token = await getYouTubeAccessToken(env);
+  if (!token) {
+    console.log(`  [YouTube] Skipped for ${item.id} (YouTube OAuth secrets not configured yet).`);
+    return null;
+  }
+  const srcUrl = item.yt_video_url || item.video_url;
+  if (!srcUrl) throw new Error(`Item ${item.id} has no yt_video_url or video_url.`);
+
+  console.log(`[YouTube Shorts] Downloading MP4 from Release (${srcUrl})...`);
+  const vidRes = await fetch(srcUrl, { redirect: 'follow' });
+  if (!vidRes.ok) throw new Error(`Failed to fetch YouTube Short MP4 (${vidRes.status})`);
+  const vidBuf = Buffer.from(await vidRes.arrayBuffer());
+  console.log(`  Downloaded ${(vidBuf.length / 1048576).toFixed(2)} MB.`);
+
+  const ytTitle = (item.yt_title || `${item.figure} Dark History #shorts`).slice(0, 100);
+  const fullLink = item.youtube_video_id ? `https://www.youtube.com/watch?v=${item.youtube_video_id}` : 'https://www.youtube.com/@theparadigmw';
+  const ytDesc = item.yt_description || `${item.caption || ''}\n\nWatch the full episode here: ${fullLink}\n\n#shorts #darkhistory #history`;
+  const ytTags = item.yt_tags || ['shorts', 'dark history', 'history', item.figure, 'The Paradigm'];
+
+  const metadata = {
+    snippet: {
+      title: ytTitle,
+      description: ytDesc,
+      tags: ytTags,
+      categoryId: '27', // Education
+      defaultLanguage: 'en',
+    },
+    status: {
+      privacyStatus: 'public',
+      selfDeclaredMadeForKids: false,
+    },
+  };
+
+  console.log(`[YouTube Shorts] Starting official resumable upload: "${ytTitle}"...`);
+  const initRes = await fetch(
+    'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
+    {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        'Content-Type': 'application/json; charset=UTF-8',
+        'X-Upload-Content-Length': String(vidBuf.length),
+        'X-Upload-Content-Type': 'video/mp4',
+      },
+      body: JSON.stringify(metadata),
+    }
+  );
+  if (!initRes.ok) {
+    throw new Error(`YouTube upload init failed (${initRes.status}): ${await initRes.text()}`);
+  }
+  const uploadUrl = initRes.headers.get('location');
+  if (!uploadUrl) throw new Error('YouTube did not return a resumable upload Location header.');
+
+  const putRes = await fetch(uploadUrl, {
+    method: 'PUT',
+    headers: {
+      'Content-Length': String(vidBuf.length),
+      'Content-Type': 'video/mp4',
+    },
+    body: vidBuf,
+  });
+  const pubData = await putRes.json().catch(() => ({}));
+  if (!putRes.ok || !pubData.id) {
+    throw new Error(`YouTube upload PUT failed (${putRes.status}): ${JSON.stringify(pubData)}`);
+  }
+  console.log(`  YOUTUBE SHORT PUBLISHED! https://youtube.com/shorts/${pubData.id}`);
+  return pubData.id;
+}
+
+// ============================================================================
+// CLEANUP & MAIN ORCHESTRATOR
+// ============================================================================
+async function cleanupReleaseAssets(item, env) {
   if (!env.GITHUB_REPO || !env.GITHUB_TOKEN) return;
-  for (const [idKey, urlKey] of [['release_asset_id', 'video_url'], ['cover_asset_id', 'cover_url']]) {
+  for (const [idKey, urlKey] of [
+    ['release_asset_id', 'video_url'],
+    ['cover_asset_id', 'cover_url'],
+    ['yt_asset_id', 'yt_video_url'],
+  ]) {
     const assetId = item[idKey];
     if (!assetId) continue;
     try {
@@ -219,16 +272,25 @@ async function cleanupReleaseAsset(item, env) {
   }
 }
 
+async function verifyToken(env) {
+  if (env.MAKE_WEBHOOK_URL) {
+    console.log(`INSTAGRAM (MAKE.COM WEBHOOK) CONFIGURED: ${env.MAKE_WEBHOOK_URL.replace(/\/[^/]+$/, '/********')}`);
+  } else if (env.IG_USER_ID && env.IG_ACCESS_TOKEN) {
+    const apiBase = getApiBase(env);
+    const url = `${apiBase}/${encodeURIComponent(env.IG_USER_ID)}?fields=id,username&access_token=${encodeURIComponent(env.IG_ACCESS_TOKEN)}`;
+    console.log('INSTAGRAM DIRECT META API:', JSON.stringify(await graphFetch(url)));
+  } else {
+    console.log('INSTAGRAM NOT CONFIGURED.');
+  }
+  await verifyYouTube(env);
+}
+
 async function main() {
   const args = new Set(process.argv.slice(2));
   const env = loadEnv();
 
-  if (args.has('--verify-token')) {
+  if (args.has('--verify-token') || args.has('--verify-youtube')) {
     await verifyToken(env);
-    return;
-  }
-  if (args.has('--refresh-token')) {
-    await refreshToken(env);
     return;
   }
 
@@ -237,24 +299,25 @@ async function main() {
   const nowStr = nowBerlinYmdHm();
   const queue = JSON.parse(fs.readFileSync(QUEUE_PATH, 'utf8'));
 
-  // Clean up temporary Release assets for Reels published > 1 hour ago (avoids deleting while Make/Instagram is still ingesting!)
-  let cleanedOld = false;
+  // Deferred cleanup: delete Release assets only for items published > 1h ago
+  let changed = false;
   if (!dryRun) {
     const oneHourMs = 60 * 60 * 1000;
     for (const oldItem of queue.items || []) {
+      const hasAssets = oldItem.release_asset_id || oldItem.cover_asset_id || oldItem.yt_asset_id;
       if (
         oldItem.status === 'published' &&
-        (oldItem.release_asset_id || oldItem.cover_asset_id) &&
+        hasAssets &&
         oldItem.published_at &&
         Date.now() - new Date(oldItem.published_at).getTime() > oneHourMs
       ) {
-        await cleanupReleaseAsset(oldItem, env);
-        cleanedOld = true;
+        await cleanupReleaseAssets(oldItem, env);
+        changed = true;
       }
     }
   }
 
-  const queued = (queue.items || []).filter((x) => x.status === 'queued' && x.video_url);
+  const queued = (queue.items || []).filter((x) => x.status === 'queued' && (x.video_url || x.yt_video_url));
   const due = forceNext
     ? queued.slice(0, 1)
     : queued.filter((x) => (x.scheduled_local || '9999-99-99 99:99') <= nowStr);
@@ -265,47 +328,85 @@ async function main() {
     console.log(JSON.stringify({
       mode: 'DRY_RUN',
       now_berlin: nowStr,
+      yt_configured: Boolean(env.YT_CLIENT_ID && env.YT_CLIENT_SECRET && env.YT_REFRESH_TOKEN),
+      ig_configured: Boolean(env.MAKE_WEBHOOK_URL || (env.IG_USER_ID && env.IG_ACCESS_TOKEN)),
       due_ids: due.map((x) => ({ id: x.id, scheduled_local: x.scheduled_local, style: x.style })),
       all_pending: (queue.items || [])
         .filter((x) => x.status !== 'published')
-        .map((x) => ({ id: x.id, status: x.status, scheduled_local: x.scheduled_local, style: x.style })),
+        .map((x) => ({
+          id: x.id,
+          status: x.status,
+          scheduled_local: x.scheduled_local,
+          style: x.style,
+          has_ig_video: Boolean(x.video_url),
+          has_yt_video: Boolean(x.yt_video_url),
+          yt_title: x.yt_title || null,
+        })),
     }, null, 2));
     return;
   }
 
   if (due.length === 0) {
-    if (cleanedOld) {
+    if (changed) {
       queue.updated_at = new Date().toISOString();
       fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n', 'utf8');
     }
-    console.log('No Reels due right now. Exiting cleanly.');
+    console.log('No Reels/Shorts due right now. Exiting cleanly.');
     return;
   }
 
-  // Publish at most 1 Reel per trigger (strictly protects rate limits & spacing)
+  // Publish at most 1 slot per trigger across BOTH Instagram Reels & YouTube Shorts
   const item = due[0];
-  try {
-    const igMediaId = await publishReelOfficial(item, env);
-    item.status = 'published';
-    item.ig_media_id = igMediaId;
-    item.published_at = new Date().toISOString();
-    // Only delete immediately in direct Meta Graph mode (where polling already confirmed FINISHED).
-    // In Make Webhook mode, keep the asset alive for 1+ hour so Make & Instagram finish ingestion safely.
-    if (!env.MAKE_WEBHOOK_URL) {
-      await cleanupReleaseAsset(item, env);
+  let anyError = null;
+
+  // 1. Instagram Reels
+  if (item.ig_status !== 'published' && item.video_url && (env.MAKE_WEBHOOK_URL || env.IG_ACCESS_TOKEN)) {
+    try {
+      const igMediaId = await publishInstagramOfficial(item, env);
+      item.ig_media_id = igMediaId;
+      item.ig_status = 'published';
+      item.ig_published_at = new Date().toISOString();
+      changed = true;
+    } catch (e) {
+      console.error(`Instagram publish failed for ${item.id}:`, e.message);
+      item.ig_error = e.message;
+      anyError = e;
     }
-  } catch (e) {
-    console.error(`Publish failed for ${item.id}:`, e.message);
-    item.last_error = e.message;
-    item.failed_at = new Date().toISOString();
-    queue.updated_at = new Date().toISOString();
-    fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n', 'utf8');
-    process.exit(1);
   }
 
-  queue.updated_at = new Date().toISOString();
-  fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n', 'utf8');
-  console.log(`Queue updated cleanly. Published: ${item.id}`);
+  // 2. YouTube Shorts (trimmed version without Instagram "Link in bio" outro!)
+  const ytConfigured = Boolean(env.YT_CLIENT_ID && env.YT_CLIENT_SECRET && env.YT_REFRESH_TOKEN);
+  if (ytConfigured && item.yt_status !== 'published' && (item.yt_video_url || item.video_url)) {
+    try {
+      const ytShortId = await publishYouTubeShortOfficial(item, env);
+      if (ytShortId) {
+        item.yt_short_id = ytShortId;
+        item.yt_status = 'published';
+        item.yt_published_at = new Date().toISOString();
+        changed = true;
+      }
+    } catch (e) {
+      console.error(`YouTube Shorts publish failed for ${item.id}:`, e.message);
+      item.yt_error = e.message;
+      anyError = e;
+    }
+  }
+
+  // Mark slot fully published once all configured platforms succeeded
+  const igDone = !env.MAKE_WEBHOOK_URL && !env.IG_ACCESS_TOKEN ? true : item.ig_status === 'published';
+  const ytDone = !ytConfigured ? true : item.yt_status === 'published';
+  if (igDone && ytDone) {
+    item.status = 'published';
+    item.published_at = new Date().toISOString();
+    changed = true;
+  }
+
+  if (changed) {
+    queue.updated_at = new Date().toISOString();
+    fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n', 'utf8');
+  }
+  if (anyError) process.exit(1);
+  console.log(`Queue updated cleanly. Published slot: ${item.id} (IG=${item.ig_status || 'skip'}, YT=${item.yt_status || 'skip'})`);
 }
 
 main().catch((e) => {

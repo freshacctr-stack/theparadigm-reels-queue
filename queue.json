@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T21:42:40.836Z",
+  "updated_at": "2026-12-14T21:49:17.604Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -60,7 +60,23 @@
       "ig_media_id": null,
       "published_at": null,
       "video_filename": "AlexanderTheGreat_Style1_Magnates_34s_Reel.mp4",
-      "cover_filename": "AlexanderTheGreat_Style1_Magnates_34s_Cover.jpg"
+      "cover_filename": "AlexanderTheGreat_Style1_Magnates_34s_Cover.jpg",
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-01-alex-cleitus_yt.mp4",
+      "yt_asset_id": 881909459,
+      "yt_filename": "AlexanderTheGreat_Style1_Magnates_YTShort.mp4",
+      "yt_title": "Alexander the Great Killed His Best Friend in 1 Second #shorts",
+      "yt_description": "History calls him \"The Great\" — but in one drunken second, Alexander the Great murdered Cleitus the Black, the man who had saved his life.\n\nWatch the full episode here: https://www.youtube.com/watch?v=4MLLkbYCFro\n\n#shorts #AlexanderTheGreat #DarkHistory #AncientHistory #HistoryShorts #TheParadigm",
+      "yt_tags": [
+        "shorts",
+        "Alexander the Great",
+        "dark history",
+        "ancient history",
+        "Cleitus the Black",
+        "history shorts",
+        "The Paradigm"
+      ],
+      "yt_status": "queued",
+      "ig_status": "queued"
     },
     {
       "id": "reel-20261214-02-alex-babylon",
@@ -80,7 +96,23 @@
       "ig_media_id": null,
       "published_at": null,
       "video_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Reel.mp4",
-      "cover_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Cover.jpg"
+      "cover_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Cover.jpg",
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-02-alex-babylon_yt.mp4",
+      "yt_asset_id": 881911476,
+      "yt_filename": "AlexanderTheGreat_Style2_YumurtaMap_YTShort.mp4",
+      "yt_title": "Was Alexander the Great Buried Alive in a Golden Coffin? #shorts",
+      "yt_description": "He couldn't move. He couldn't speak. Yet his generals laid Alexander the Great inside a golden coffin in Babylon — while he may have still been alive.\n\nWatch the full episode here: https://www.youtube.com/watch?v=4MLLkbYCFro\n\n#shorts #AlexanderTheGreat #DarkHistory #Babylon #AncientHistory #HistoryAnimation #TheParadigm",
+      "yt_tags": [
+        "shorts",
+        "Alexander the Great",
+        "dark history",
+        "Babylon",
+        "buried alive",
+        "history animation",
+        "The Paradigm"
+      ],
+      "yt_status": "queued",
+      "ig_status": "queued"
     },
     {
       "id": "reel-20261216-01-mehmed-vlad",
@@ -100,7 +132,23 @@
       "ig_media_id": null,
       "published_at": null,
       "video_filename": "MehmedTheConqueror_Style1_VladDracula_34s_Reel.mp4",
-      "cover_filename": "MehmedTheConqueror_Style1_VladDracula_34s_Cover.jpg"
+      "cover_filename": "MehmedTheConqueror_Style1_VladDracula_34s_Cover.jpg",
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-01-mehmed-vlad_yt.mp4",
+      "yt_asset_id": 881912625,
+      "yt_filename": "MehmedTheConqueror_Style1_VladDracula_YTShort.mp4",
+      "yt_title": "The Only Man Mehmed the Conqueror Feared: Dracula #shorts",
+      "yt_description": "When Mehmed the Conqueror marched into Wallachia in 1462, he found 20,000 soldiers impaled on wooden stakes — a warning from his childhood rival, Vlad the Impaler (Dracula).\n\nWatch how Mehmed broke Dracula in the full episode: https://www.youtube.com/watch?v=mSSNoqmYtpw\n\n#shorts #MehmedTheConqueror #VladTheImpaler #Dracula #DarkHistory #OttomanEmpire #HistoryShorts #TheParadigm",
+      "yt_tags": [
+        "shorts",
+        "Mehmed the Conqueror",
+        "Vlad the Impaler",
+        "Dracula",
+        "dark history",
+        "Ottoman Empire",
+        "The Paradigm"
+      ],
+      "yt_status": "queued",
+      "ig_status": "queued"
     },
     {
       "id": "reel-20261216-02-mehmed-poison",
@@ -120,7 +168,23 @@
       "ig_media_id": null,
       "published_at": null,
       "video_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Reel.mp4",
-      "cover_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Cover.jpg"
+      "cover_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Cover.jpg",
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-02-mehmed-poison_yt.mp4",
+      "yt_asset_id": 881914135,
+      "yt_filename": "MehmedTheConqueror_Style2_Poison1481_YTShort.mp4",
+      "yt_title": "Was Mehmed the Conqueror Poisoned by His Own Son? #shorts",
+      "yt_description": "At 51, while marching to take Rome itself, Mehmed the Conqueror suddenly collapsed inside his war tent — and his personal physician vanished that very night.\n\nWatch the full investigation here: https://www.youtube.com/watch?v=mSSNoqmYtpw\n\n#shorts #MehmedTheConqueror #DarkHistory #OttomanEmpire #1453 #HistoryAnimation #TheParadigm",
+      "yt_tags": [
+        "shorts",
+        "Mehmed the Conqueror",
+        "Ottoman Empire",
+        "dark history",
+        "Constantinople",
+        "history animation",
+        "The Paradigm"
+      ],
+      "yt_status": "queued",
+      "ig_status": "queued"
     }
   ]
 }
