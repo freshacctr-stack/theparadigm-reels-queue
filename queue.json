@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T21:42:20.078Z",
+  "updated_at": "2026-12-14T21:42:40.836Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -31,6 +31,13 @@
       "youtube_video_id": "mSSNoqmYtpw",
       "moment_key": "mehmed-vs-vlad-forest-of-stakes",
       "style": "style1-magnates-collage",
+      "produced_at": "2026-12-14"
+    },
+    {
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-1481-poison-mystery",
+      "style": "style2-yumurta-map",
       "produced_at": "2026-12-14"
     }
   ],
@@ -94,6 +101,26 @@
       "published_at": null,
       "video_filename": "MehmedTheConqueror_Style1_VladDracula_34s_Reel.mp4",
       "cover_filename": "MehmedTheConqueror_Style1_VladDracula_34s_Cover.jpg"
+    },
+    {
+      "id": "reel-20261216-02-mehmed-poison",
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-1481-poison-mystery",
+      "style": "style2-yumurta-map",
+      "slot": 2,
+      "scheduled_local": "2026-12-16 22:00",
+      "timezone": "Europe/Berlin",
+      "caption": "At 21, Mehmed the Conqueror ended the Byzantine Empire. At 51, while marching toward his final dream — Rome itself — he suddenly collapsed inside his royal war tent.\n\nWithin three days, he was dead. The palace called it illness… yet his personal physician, Yakup Pasha, vanished that very night.\n\nWas the conqueror of Constantinople poisoned — and did his own son Bayezid give the order? Tell us your theory below. 👇\n\n▶ Watch the full investigation on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\n\n#MehmedTheConqueror #OttomanEmpire #DarkHistory #FallOfConstantinople #1453 #HistorySecrets #TrueCrimeHistory #AncientHistory #HistoryUncensored #HistoryReels #HistoryAnimation #TheParadigm",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-02-mehmed-poison.mp4",
+      "release_asset_id": 881887893,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-02-mehmed-poison_cover.jpg",
+      "cover_asset_id": 881889320,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Reel.mp4",
+      "cover_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Cover.jpg"
     }
   ]
 }
