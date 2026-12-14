@@ -1,6 +1,15 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-14T20:49:38.636Z",
+  "version": 2,
+  "updated_at": "2026-12-14T21:26:01.393Z",
+  "known_youtube_videos": [
+    "4MLLkbYCFro"
+  ],
+  "new_video_boost": {
+    "active": false,
+    "youtube_video_id": null,
+    "title": null,
+    "days_remaining": 0
+  },
   "used_moments": [
     {
       "figure": "Alexander the Great",
@@ -27,13 +36,16 @@
       "slot": 1,
       "scheduled_local": "2026-12-15 18:00",
       "timezone": "Europe/Berlin",
-      "caption": "In one drunken second, Alexander the Great killed the man who saved his life — Cleitus the Black. For three days afterward, the conqueror of the world locked himself in his tent, refused to eat, and stared at the blood on his hands.\n\nWhat happened next changed the entire empire.\n\nWatch the full story on YouTube: The Paradigm (@theparadigmw) — Link in Bio.\n\n#alexanderthegreat #darkhistory #ancienthistory #historyreels #historydocumentary #macedonia #untoldhistory #theparadigm",
+      "caption": "History calls him \"The Great\" — but in one drunken second, Alexander the Great murdered the man who had literally saved his life on the battlefield: Cleitus the Black.\n\nFor three days afterward, the conqueror of the world locked himself inside his tent, refused food, and stared at the blood on his hands.\n\nWas Alexander a visionary genius, or just history's most ruthless warlord? Drop your verdict below. 👇\n\n▶ Watch what happened next on YouTube: The Paradigm (@theparadigmw) — Link in Bio 🔗\n\n#AlexanderTheGreat #DarkHistory #AncientHistory #HistorySecrets #HistoryUncensored #TrueCrimeHistory #HistoricalFigures #Macedonia #HistoryReels #HistoryDocumentary #UntoldHistory #TheParadigm",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-01-alex-cleitus.mp4",
-      "release_asset_id": 881678651,
+      "release_asset_id": 881819601,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-01-alex-cleitus_cover.jpg",
+      "cover_asset_id": 881820375,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
-      "video_filename": "AlexanderTheGreat_Style1_Magnates_34s_Reel.mp4"
+      "video_filename": "AlexanderTheGreat_Style1_Magnates_34s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_Style1_Magnates_34s_Cover.jpg"
     },
     {
       "id": "reel-20261214-02-alex-babylon",
@@ -44,13 +56,16 @@
       "slot": 2,
       "scheduled_local": "2026-12-15 22:00",
       "timezone": "Europe/Berlin",
-      "caption": "He couldn't move. He couldn't speak. Yet his generals laid Alexander the Great inside a golden coffin — while he was still alive.\n\nIn twelve years, he marched from Macedon to Persia without losing a single battle. Then, six days after his body failed, it still hadn't begun to decay.\n\nDid disease paralyze the conqueror of the world… or did someone at that table poison him?\n\nWatch the full story on YouTube: The Paradigm (@theparadigmw) — Link in Bio.\n\n#alexanderthegreat #darkhistory #ancienthistory #historyreels #historyanimation #babylon #macedonia #untoldhistory #theparadigm",
+      "caption": "He couldn't move. He couldn't speak. Yet his own generals laid Alexander the Great inside a golden coffin — while he may have still been alive.\n\nIn twelve years, he marched from Macedon to Persia without losing a single battle. Then, six days after his body failed in Babylon, it still hadn't begun to decay.\n\nDisease… or did someone at that banquet table poison the conqueror of the world? Tell us your theory below. 👇\n\n▶ Watch the full investigation on YouTube: The Paradigm (@theparadigmw) — Link in Bio 🔗\n\n#AlexanderTheGreat #DarkHistory #AncientHistory #HistorySecrets #HistoryUncensored #TrueCrimeHistory #Babylon #Macedonia #HistoryReels #HistoryAnimation #UntoldHistory #TheParadigm",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-02-alex-babylon.mp4",
-      "release_asset_id": 881679475,
+      "release_asset_id": 881820482,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-02-alex-babylon_cover.jpg",
+      "cover_asset_id": 881821025,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
-      "video_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Reel.mp4"
+      "video_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_Style2_YumurtaMap_30s_Cover.jpg"
     }
   ]
 }
