@@ -229,6 +229,24 @@ async function main() {
   const forceNext = args.has('--force-next');
   const nowStr = nowBerlinYmdHm();
   const queue = JSON.parse(fs.readFileSync(QUEUE_PATH, 'utf8'));
+
+  // Clean up temporary Release assets for Reels published > 1 hour ago (avoids deleting while Make/Instagram is still ingesting!)
+  let cleanedOld = false;
+  if (!dryRun) {
+    const oneHourMs = 60 * 60 * 1000;
+    for (const oldItem of queue.items || []) {
+      if (
+        oldItem.status === 'published' &&
+        oldItem.release_asset_id &&
+        oldItem.published_at &&
+        Date.now() - new Date(oldItem.published_at).getTime() > oneHourMs
+      ) {
+        await cleanupReleaseAsset(oldItem, env);
+        cleanedOld = true;
+      }
+    }
+  }
+
   const queued = (queue.items || []).filter((x) => x.status === 'queued' && x.video_url);
   const due = forceNext
     ? queued.slice(0, 1)
@@ -249,6 +267,10 @@ async function main() {
   }
 
   if (due.length === 0) {
+    if (cleanedOld) {
+      queue.updated_at = new Date().toISOString();
+      fs.writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n', 'utf8');
+    }
     console.log('No Reels due right now. Exiting cleanly.');
     return;
   }
@@ -260,7 +282,11 @@ async function main() {
     item.status = 'published';
     item.ig_media_id = igMediaId;
     item.published_at = new Date().toISOString();
-    await cleanupReleaseAsset(item, env);
+    // Only delete immediately in direct Meta Graph mode (where polling already confirmed FINISHED).
+    // In Make Webhook mode, keep the asset alive for 1+ hour so Make & Instagram finish ingestion safely.
+    if (!env.MAKE_WEBHOOK_URL) {
+      await cleanupReleaseAsset(item, env);
+    }
   } catch (e) {
     console.error(`Publish failed for ${item.id}:`, e.message);
     item.last_error = e.message;
