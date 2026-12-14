@@ -1,0 +1,13 @@
+.env
+daily_state.json
+config.json
+MASTER_NOTES.md
+META_API_SETUP_GUIDE.md
+check_daily_status.mjs
+enqueue_reel.mjs
+*.mp4
+*.wav
+*.mp3
+*.log
+node_modules/
+tmp/
