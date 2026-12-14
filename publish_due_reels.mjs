@@ -118,6 +118,7 @@ async function publishViaMakeWebhook(item, env) {
       style: item.style,
       scheduled_local: item.scheduled_local,
       video_url: item.video_url,
+      cover_url: item.cover_url || '',
       caption: item.caption || '',
       share_to_feed: true,
     }),
@@ -144,13 +145,15 @@ async function publishReelOfficial(item, env) {
   const apiBase = getApiBase(env);
 
   console.log(`[1/3] Creating official Instagram REELS container via ${apiBase} for ${item.id}...`);
-  const createBody = new URLSearchParams({
+  const createParams = {
     media_type: 'REELS',
     video_url: item.video_url,
     caption: item.caption || '',
     share_to_feed: 'true',
     access_token: IG_ACCESS_TOKEN,
-  });
+  };
+  if (item.cover_url) createParams.cover_url = item.cover_url;
+  const createBody = new URLSearchParams(createParams);
   const created = await graphFetch(`${apiBase}/${encodeURIComponent(IG_USER_ID)}/media`, {
     method: 'POST',
     body: createBody,
@@ -190,25 +193,29 @@ async function publishReelOfficial(item, env) {
 }
 
 async function cleanupReleaseAsset(item, env) {
-  if (!item.release_asset_id || !env.GITHUB_REPO || !env.GITHUB_TOKEN) return;
-  try {
-    const res = await fetch(
-      `https://api.github.com/repos/${env.GITHUB_REPO}/releases/assets/${item.release_asset_id}`,
-      {
-        method: 'DELETE',
-        headers: {
-          Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-          Accept: 'application/vnd.github+json',
-        },
+  if (!env.GITHUB_REPO || !env.GITHUB_TOKEN) return;
+  for (const [idKey, urlKey] of [['release_asset_id', 'video_url'], ['cover_asset_id', 'cover_url']]) {
+    const assetId = item[idKey];
+    if (!assetId) continue;
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${env.GITHUB_REPO}/releases/assets/${assetId}`,
+        {
+          method: 'DELETE',
+          headers: {
+            Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+            Accept: 'application/vnd.github+json',
+          },
+        }
+      );
+      if (res.ok || res.status === 404) {
+        console.log(`  Cleaned up temporary release asset #${assetId} (${idKey}).`);
+        item[idKey] = null;
+        item[urlKey] = null;
       }
-    );
-    if (res.ok || res.status === 404) {
-      console.log(`  Cleaned up temporary release asset #${item.release_asset_id}.`);
-      item.release_asset_id = null;
-      item.video_url = null;
+    } catch (e) {
+      console.warn(`  [WARN] Could not cleanup release asset ${idKey}: ${e.message}`);
     }
-  } catch (e) {
-    console.warn(`  [WARN] Could not cleanup release asset: ${e.message}`);
   }
 }
 
@@ -237,7 +244,7 @@ async function main() {
     for (const oldItem of queue.items || []) {
       if (
         oldItem.status === 'published' &&
-        oldItem.release_asset_id &&
+        (oldItem.release_asset_id || oldItem.cover_asset_id) &&
         oldItem.published_at &&
         Date.now() - new Date(oldItem.published_at).getTime() > oneHourMs
       ) {
