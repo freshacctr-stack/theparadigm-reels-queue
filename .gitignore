@@ -7,6 +7,7 @@ check_daily_status.mjs
 enqueue_reel.mjs
 make_yt_short.mjs
 sync_yt_shorts.mjs
+schedule_yt_short.mjs
 *.mp4
 *.wav
 *.mp3

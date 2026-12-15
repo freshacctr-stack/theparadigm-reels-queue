@@ -375,8 +375,9 @@ async function main() {
   }
 
   // 2. YouTube Shorts (trimmed version without Instagram "Link in bio" outro!)
+  // Skip if already 'published' OR 'scheduled' (pre-uploaded with Related Video attached in YouTube Studio!)
   const ytConfigured = Boolean(env.YT_CLIENT_ID && env.YT_CLIENT_SECRET && env.YT_REFRESH_TOKEN);
-  if (ytConfigured && item.yt_status !== 'published' && (item.yt_video_url || item.video_url)) {
+  if (ytConfigured && item.yt_status !== 'published' && item.yt_status !== 'scheduled' && (item.yt_video_url || item.video_url)) {
     try {
       const ytShortId = await publishYouTubeShortOfficial(item, env);
       if (ytShortId) {
@@ -394,7 +395,7 @@ async function main() {
 
   // Mark slot fully published once all configured platforms succeeded
   const igDone = !env.MAKE_WEBHOOK_URL && !env.IG_ACCESS_TOKEN ? true : item.ig_status === 'published';
-  const ytDone = !ytConfigured ? true : item.yt_status === 'published';
+  const ytDone = !ytConfigured ? true : (item.yt_status === 'published' || item.yt_status === 'scheduled');
   if (igDone && ytDone) {
     item.status = 'published';
     item.published_at = new Date().toISOString();
