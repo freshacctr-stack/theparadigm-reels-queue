@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T00:06:28.516Z",
+  "updated_at": "2026-12-15T17:29:39.724Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -56,9 +56,9 @@
       "release_asset_id": 882408455,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-01-alex-cleitus_cover.jpg",
       "cover_asset_id": 881820375,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1797355776659",
+      "published_at": "2026-12-15T17:29:39.724Z",
       "video_filename": "AlexanderTheGreat_Style1_Magnates_34s_Reel.mp4",
       "cover_filename": "AlexanderTheGreat_Style1_Magnates_34s_Cover.jpg",
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261214-01-alex-cleitus_yt.mp4",
@@ -75,9 +75,12 @@
         "history shorts",
         "The Paradigm"
       ],
-      "yt_status": "queued",
-      "ig_status": "queued",
-      "media_replaced_at": "2026-12-15T00:05:51.270Z"
+      "yt_status": "published",
+      "ig_status": "published",
+      "media_replaced_at": "2026-12-15T00:05:51.270Z",
+      "ig_published_at": "2026-12-15T17:29:36.659Z",
+      "yt_short_id": "65AX3GaUQOM",
+      "yt_published_at": "2026-12-15T17:29:39.724Z"
     },
     {
       "id": "reel-20261214-02-alex-babylon",
