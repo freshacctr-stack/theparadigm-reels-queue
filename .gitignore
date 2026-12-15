@@ -14,3 +14,4 @@ schedule_yt_short.mjs
 *.log
 node_modules/
 tmp/
+studio_profile/
