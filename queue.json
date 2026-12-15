@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T17:37:12.791Z",
+  "updated_at": "2026-12-15T17:57:46.491Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -120,7 +120,10 @@
       "media_replaced_at": "2026-12-15T00:06:28.515Z",
       "yt_short_id": "6kMwP5ouYvM",
       "yt_publish_at": "2026-12-15T21:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "4MLLkbYCFro",
+      "yt_related_attached_at": "2026-12-15T17:57:44.946Z",
+      "yt_related_attached_by": "studio-manual-agent"
     },
     {
       "id": "reel-20261216-01-mehmed-vlad",
@@ -159,7 +162,10 @@
       "ig_status": "queued",
       "yt_short_id": "5ubQ3otNV0k",
       "yt_publish_at": "2026-12-16T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "mSSNoqmYtpw",
+      "yt_related_attached_at": "2026-12-15T17:57:44.946Z",
+      "yt_related_attached_by": "studio-manual-agent"
     },
     {
       "id": "reel-20261216-02-mehmed-poison",
@@ -198,7 +204,10 @@
       "ig_status": "queued",
       "yt_short_id": "4BClOh85uW4",
       "yt_publish_at": "2026-12-16T21:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "mSSNoqmYtpw",
+      "yt_related_attached_at": "2026-12-15T17:57:44.946Z",
+      "yt_related_attached_by": "studio-manual-agent"
     }
   ]
 }
