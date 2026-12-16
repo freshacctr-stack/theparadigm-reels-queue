@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T18:15:44.179Z",
+  "updated_at": "2026-12-16T18:16:09.674Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -248,7 +248,11 @@
       "published_at": null,
       "video_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Reel.mp4",
       "cover_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Cover.jpg",
-      "yt_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_YTShort.mp4"
+      "yt_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_YTShort.mp4",
+      "yt_short_id": "_mgVFcARvdE",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-17T17:00:00.000Z",
+      "yt_related_attached": false
     },
     {
       "id": "reel-20261217-02-mehmed-boy-sultan",
