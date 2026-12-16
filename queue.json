@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T18:15:24.307Z",
+  "updated_at": "2026-12-16T18:15:44.179Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -45,6 +45,13 @@
       "youtube_video_id": "4MLLkbYCFro",
       "moment_key": "alexander-hyphasis-mutiny",
       "style": "style1-magnates-collage",
+      "produced_at": "2026-12-16"
+    },
+    {
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-boy-sultan-return",
+      "style": "style2-yumurta-map",
       "produced_at": "2026-12-16"
     }
   ],
@@ -242,6 +249,31 @@
       "video_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Reel.mp4",
       "cover_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Cover.jpg",
       "yt_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_YTShort.mp4"
+    },
+    {
+      "id": "reel-20261217-02-mehmed-boy-sultan",
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-boy-sultan-return",
+      "style": "style2-yumurta-map",
+      "slot": 2,
+      "scheduled_local": "2026-12-17 22:00",
+      "timezone": "Europe/Berlin",
+      "caption": "At twelve, he was handed an empire. At fourteen, it was taken away from him.\r\n\r\nThe boy who would conquer Constantinople spent years waiting for one letter. When it came, one tiny obstacle was still in the palace.\r\n\r\nDid the humiliation make him The Conqueror? Tell us below. 👇\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#MehmedTheConqueror #OttomanEmpire #DarkHistory #FallOfConstantinople #MedievalHistory #Sultan #HistoryReels #HistoryAnimation #UntoldHistory #TheParadigm",
+      "yt_title": "He Lost His Throne as a Child. Then a Letter Arrived #shorts",
+      "yt_description": "Before he took Constantinople, Mehmed was a boy sultan who lost his own throne.\n#mehmed #ottomanempire #history #darkhistory\n\nFull story: https://www.youtube.com/watch?v=mSSNoqmYtpw\n\n#shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-02-mehmed-boy-sultan.mp4",
+      "release_asset_id": 891794546,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-02-mehmed-boy-sultan_cover.jpg",
+      "cover_asset_id": 891795126,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-02-mehmed-boy-sultan_yt.mp4",
+      "yt_asset_id": 891795218,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "MehmedTheConqueror_Style2_BoySultan_30s_Reel.mp4",
+      "cover_filename": "MehmedTheConqueror_Style2_BoySultan_30s_Cover.jpg",
+      "yt_filename": "MehmedTheConqueror_Style2_BoySultan_30s_YTShort.mp4"
     }
   ]
 }
