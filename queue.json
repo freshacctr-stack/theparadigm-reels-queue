@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T17:30:13.508Z",
+  "updated_at": "2026-12-16T18:15:24.307Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -39,6 +39,13 @@
       "moment_key": "mehmed-1481-poison-mystery",
       "style": "style2-yumurta-map",
       "produced_at": "2026-12-14"
+    },
+    {
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-hyphasis-mutiny",
+      "style": "style1-magnates-collage",
+      "produced_at": "2026-12-16"
     }
   ],
   "items": [
@@ -210,6 +217,31 @@
       "yt_related_video_id": "mSSNoqmYtpw",
       "yt_related_attached_at": "2026-12-15T17:57:44.946Z",
       "yt_related_attached_by": "studio-manual-agent"
+    },
+    {
+      "id": "reel-20261217-01-alex-hyphasis",
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-hyphasis-mutiny",
+      "style": "style1-magnates-collage",
+      "slot": 1,
+      "scheduled_local": "2026-12-17 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "He never lost a battle. Then, deep in India, his own army refused to take another step.\r\n\r\nEight years of marching. Endless rain. And a king who locked himself in his tent, waiting for them to give in.\r\n\r\nWould you have crossed that river for him? Tell us below. 👇\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#AlexanderTheGreat #DarkHistory #AncientHistory #MilitaryHistory #Mutiny #India #Macedonia #HistoryReels #HistoryDocumentary #UntoldHistory #TheParadigm",
+      "yt_title": "The Only Army That Beat Alexander Was His Own #shorts",
+      "yt_description": "India, 326 BC. Alexander wanted one more river. His army had other plans.\n#alexanderthegreat #history #ancienthistory #darkhistory\n\nFull story: https://www.youtube.com/watch?v=4MLLkbYCFro\n\n#shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-01-alex-hyphasis.mp4",
+      "release_asset_id": 891793056,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-01-alex-hyphasis_cover.jpg",
+      "cover_asset_id": 891793704,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-01-alex-hyphasis_yt.mp4",
+      "yt_asset_id": 891793762,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_Cover.jpg",
+      "yt_filename": "AlexanderTheGreat_Style1_HyphasisMutiny_31s_YTShort.mp4"
     }
   ]
 }
