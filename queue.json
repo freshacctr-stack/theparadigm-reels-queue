@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T20:36:45.529Z",
+  "updated_at": "2026-12-16T21:41:24.421Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -197,9 +197,9 @@
       "release_asset_id": 881887893,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-02-mehmed-poison_cover.jpg",
       "cover_asset_id": 881889320,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1797457284420",
+      "published_at": "2026-12-16T21:41:24.421Z",
       "video_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Reel.mp4",
       "cover_filename": "MehmedTheConqueror_Style2_Poison1481_31s_Cover.jpg",
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261216-02-mehmed-poison_yt.mp4",
@@ -217,13 +217,14 @@
         "The Paradigm"
       ],
       "yt_status": "scheduled",
-      "ig_status": "queued",
+      "ig_status": "published",
       "yt_short_id": "4BClOh85uW4",
       "yt_publish_at": "2026-12-16T21:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "mSSNoqmYtpw",
       "yt_related_attached_at": "2026-12-15T17:57:44.946Z",
-      "yt_related_attached_by": "studio-manual-agent"
+      "yt_related_attached_by": "studio-manual-agent",
+      "ig_published_at": "2026-12-16T21:41:24.420Z"
     },
     {
       "id": "reel-20261217-01-alex-hyphasis",
