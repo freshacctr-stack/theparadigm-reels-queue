@@ -2,12 +2,16 @@ name: Publish Due Instagram Reels (Official Meta Graph API)
 
 on:
   schedule:
-    # Covers 18:00 and 22:00 Europe/Berlin across BOTH winter (CET UTC+1) and summer (CEST UTC+2).
+    # US-audience slots (from 2026-12-18): 18:00 Berlin (= 12:00 ET) and 01:00 Berlin next day (= 19:00 ET).
+    # Each slot has a winter (CET UTC+1) and summer (CEST UTC+2) trigger.
+    # The old 22:00 Berlin triggers (20/21 UTC) stay for items queued before the change; extra runs with nothing due are harmless.
     # publish_due_reels.mjs checks exact Europe/Berlin local wall-clock time so each Reel posts once at its exact slot.
     - cron: '5 16 * * *'
     - cron: '5 17 * * *'
     - cron: '5 20 * * *'
     - cron: '5 21 * * *'
+    - cron: '5 23 * * *'
+    - cron: '5 0 * * *'
   workflow_dispatch:
     inputs:
       force_next:
