@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:52:57.622Z",
+  "updated_at": "2026-12-17T14:53:17.919Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -341,7 +341,11 @@
       "published_at": null,
       "video_filename": "Socrates_Style1_HemlockLastRequest_31s_Reel.mp4",
       "cover_filename": "Socrates_Style1_HemlockLastRequest_31s_Cover.jpg",
-      "yt_filename": "Socrates_Style1_HemlockLastRequest_31s_YTShort.mp4"
+      "yt_filename": "Socrates_Style1_HemlockLastRequest_31s_YTShort.mp4",
+      "yt_short_id": "yAFPRzsx0mw",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-18T17:00:00.000Z",
+      "yt_related_attached": false
     },
     {
       "id": "reel-20261218-02-socrates-free-meals",
