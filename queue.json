@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:52:19.294Z",
+  "updated_at": "2026-12-17T14:52:38.785Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -66,6 +66,13 @@
       "youtube_video_id": "kij7R6vVNgg",
       "moment_key": "socrates-free-meals-verdict",
       "style": "style2-yumurta-map",
+      "produced_at": "2026-12-17"
+    },
+    {
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-what-is-courage",
+      "style": "style1-magnates-collage",
       "produced_at": "2026-12-17"
     }
   ],
@@ -353,6 +360,31 @@
       "video_filename": "Socrates_Style2_FreeMealsVerdict_31s_Reel.mp4",
       "cover_filename": "Socrates_Style2_FreeMealsVerdict_31s_Cover.jpg",
       "yt_filename": "Socrates_Style2_FreeMealsVerdict_31s_YTShort.mp4"
+    },
+    {
+      "id": "reel-20261219-01-socrates-courage",
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-what-is-courage",
+      "style": "style1-magnates-collage",
+      "slot": 1,
+      "scheduled_local": "2026-12-19 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Easy question: what is courage?\r\n\r\nIn Plato's dialogue Laches, an Athenian general who has seen real battles is sure he can answer. Then Socrates asks one more question. And another.\r\n\r\nWrite your definition below. We will see if it survives.\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#Socrates #Courage #SocraticMethod #Philosophy #AncientGreece #Plato #AncientHistory #HistoryReels #Athens #TheParadigm",
+      "yt_title": "Socrates Asked a General What Courage Is #shorts",
+      "yt_description": "Plato shows a battle-tested Athenian general trying to define courage, and Socrates testing every answer.\n\nWatch the full story: https://youtu.be/kij7R6vVNgg\n\n#Socrates #SocraticMethod #Philosophy #AncientGreece #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261219-01-socrates-courage.mp4",
+      "release_asset_id": 896308046,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261219-01-socrates-courage_cover.jpg",
+      "cover_asset_id": 896308670,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261219-01-socrates-courage_yt.mp4",
+      "yt_asset_id": 896308768,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Socrates_Style1_WhatIsCourage_34s_Reel.mp4",
+      "cover_filename": "Socrates_Style1_WhatIsCourage_34s_Cover.jpg",
+      "yt_filename": "Socrates_Style1_WhatIsCourage_34s_YTShort.mp4"
     }
   ]
 }
