@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:51:59.984Z",
+  "updated_at": "2026-12-17T14:52:19.294Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -59,6 +59,13 @@
       "youtube_video_id": "kij7R6vVNgg",
       "moment_key": "socrates-hemlock-last-request",
       "style": "style1-magnates-collage",
+      "produced_at": "2026-12-17"
+    },
+    {
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-free-meals-verdict",
+      "style": "style2-yumurta-map",
       "produced_at": "2026-12-17"
     }
   ],
@@ -321,6 +328,31 @@
       "video_filename": "Socrates_Style1_HemlockLastRequest_31s_Reel.mp4",
       "cover_filename": "Socrates_Style1_HemlockLastRequest_31s_Cover.jpg",
       "yt_filename": "Socrates_Style1_HemlockLastRequest_31s_YTShort.mp4"
+    },
+    {
+      "id": "reel-20261218-02-socrates-free-meals",
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-free-meals-verdict",
+      "style": "style2-yumurta-map",
+      "slot": 2,
+      "scheduled_local": "2026-12-19 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "He had just been found guilty. His life depended on what he said next.\r\n\r\nInstead of begging, Socrates told the jury he deserved free meals for life, an honor given to Olympic champions.\r\n\r\nBravery, or the worst move ever made in a courtroom? Your verdict below.\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#Socrates #AncientGreece #Athens #Philosophy #HistoryAnimation #AncientHistory #HistoryReels #TrialOfSocrates #HistoryFacts #TheParadigm",
+      "yt_title": "Guilty, Socrates Asked for Free Meals #shorts",
+      "yt_description": "In 399 BC an Athenian jury found Socrates guilty. Asked what he deserved, he gave an answer nobody expected.\n\nWatch the full story: https://youtu.be/kij7R6vVNgg\n\n#Socrates #AncientGreece #Philosophy #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261218-02-socrates-free-meals.mp4",
+      "release_asset_id": 896306782,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261218-02-socrates-free-meals_cover.jpg",
+      "cover_asset_id": 896307219,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261218-02-socrates-free-meals_yt.mp4",
+      "yt_asset_id": 896307271,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Socrates_Style2_FreeMealsVerdict_31s_Reel.mp4",
+      "cover_filename": "Socrates_Style2_FreeMealsVerdict_31s_Cover.jpg",
+      "yt_filename": "Socrates_Style2_FreeMealsVerdict_31s_YTShort.mp4"
     }
   ]
 }
