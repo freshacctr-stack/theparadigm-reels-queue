@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:53:38.455Z",
+  "updated_at": "2026-12-17T14:53:57.714Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -399,7 +399,11 @@
       "published_at": null,
       "video_filename": "Socrates_Style1_WhatIsCourage_34s_Reel.mp4",
       "cover_filename": "Socrates_Style1_WhatIsCourage_34s_Cover.jpg",
-      "yt_filename": "Socrates_Style1_WhatIsCourage_34s_YTShort.mp4"
+      "yt_filename": "Socrates_Style1_WhatIsCourage_34s_YTShort.mp4",
+      "yt_short_id": "x8swTL_53fg",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-19T17:00:00.000Z",
+      "yt_related_attached": false
     },
     {
       "id": "reel-20261219-02-socrates-barefoot-ice",
