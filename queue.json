@@ -3,13 +3,15 @@
   "updated_at": "2026-12-17T14:54:14.184Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
-    "mSSNoqmYtpw"
+    "mSSNoqmYtpw",
+    "kij7R6vVNgg"
   ],
   "new_video_boost": {
     "active": false,
     "youtube_video_id": null,
     "title": null,
-    "days_remaining": 0
+    "days_remaining": 0,
+    "note": "Socrates kij7R6vVNgg: 4 reels queued for 2026-12-18/19 (ET days)"
   },
   "used_moments": [
     {
