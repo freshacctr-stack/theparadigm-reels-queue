@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T14:53:57.714Z",
+  "updated_at": "2026-12-17T14:54:14.184Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw"
@@ -428,7 +428,11 @@
       "published_at": null,
       "video_filename": "Socrates_Style2_BarefootOnIce_32s_Reel.mp4",
       "cover_filename": "Socrates_Style2_BarefootOnIce_32s_Cover.jpg",
-      "yt_filename": "Socrates_Style2_BarefootOnIce_32s_YTShort.mp4"
+      "yt_filename": "Socrates_Style2_BarefootOnIce_32s_YTShort.mp4",
+      "yt_short_id": "hFHm7-zyueI",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-20T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
