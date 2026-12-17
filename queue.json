@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T20:33:11.164Z",
+  "updated_at": "2026-12-17T21:41:25.555Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -308,9 +308,9 @@
       "cover_asset_id": 891795126,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261217-02-mehmed-boy-sultan_yt.mp4",
       "yt_asset_id": 891795218,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1797543685555",
+      "published_at": "2026-12-17T21:41:25.555Z",
       "video_filename": "MehmedTheConqueror_Style2_BoySultan_30s_Reel.mp4",
       "cover_filename": "MehmedTheConqueror_Style2_BoySultan_30s_Cover.jpg",
       "yt_filename": "MehmedTheConqueror_Style2_BoySultan_30s_YTShort.mp4",
@@ -320,7 +320,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "mSSNoqmYtpw",
       "yt_related_attached_at": "2026-12-16T18:25:10.857Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-17T21:41:25.555Z"
     },
     {
       "id": "reel-20261218-01-socrates-hemlock",
