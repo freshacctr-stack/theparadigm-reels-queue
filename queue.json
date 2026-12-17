@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T22:19:46.141Z",
+  "updated_at": "2026-12-17T22:20:33.179Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -415,7 +415,10 @@
       "yt_short_id": "x8swTL_53fg",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-19T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "kij7R6vVNgg",
+      "yt_related_attached_at": "2026-12-17T22:20:30.444Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261219-02-socrates-barefoot-ice",
