@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T20:30:11.675Z",
+  "updated_at": "2026-12-18T23:41:43.426Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -83,6 +83,20 @@
       "moment_key": "socrates-barefoot-on-ice",
       "style": "style2-yumurta-map",
       "produced_at": "2026-12-17"
+    },
+    {
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-children-in-court",
+      "style": "style2-yumurta-map",
+      "produced_at": "2026-12-19"
+    },
+    {
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-granicus-helmet-cleitus-save",
+      "style": "style1-magnates-collage",
+      "produced_at": "2026-12-19"
     }
   ],
   "items": [
@@ -453,6 +467,64 @@
       "yt_related_video_id": "kij7R6vVNgg",
       "yt_related_attached_at": "2026-12-17T22:21:19.205Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20261221-02-socrates-children-in-court",
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-children-in-court",
+      "style": "style2-yumurta-map",
+      "slot": 2,
+      "scheduled_local": "2026-12-22 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Socrates was on trial for his life. He refused the one thing that often saved defendants.\r\n\r\nIn 399 BC, Athenian defendants commonly brought weeping children before the jury. Socrates had three sons, and according to Plato he said he would not bring them. A juror should judge by the law, not by pity.\r\n\r\nWould you have done the same?\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#Socrates #AncientGreece #Philosophy #Athens #HistoryReels #AncientHistory #HistoryFacts #Plato #Greece #TheParadigm",
+      "yt_title": "Socrates Refused To Bring His Children To Court #shorts",
+      "yt_description": "On trial for his life in 399 BC, Socrates refused to do what many Athenian defendants did: bring his weeping children before the jury.\n\nWatch the full story: https://youtu.be/kij7R6vVNgg\n\n#Socrates #AncientGreece #Philosophy #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261221-02-socrates-children-in-court.mp4",
+      "release_asset_id": 903552099,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261221-02-socrates-children-in-court_cover.jpg",
+      "cover_asset_id": 903552914,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261221-02-socrates-children-in-court_yt.mp4",
+      "yt_asset_id": 903553042,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Socrates_Style2_ChildrenInCourt_31s_Reel.mp4",
+      "cover_filename": "Socrates_Style2_ChildrenInCourt_31s_Cover.jpg",
+      "yt_filename": "Socrates_Style2_ChildrenInCourt_31s_YTShort.mp4",
+      "yt_short_id": "t1tPueGjFTU",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-22T00:00:00.000Z",
+      "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261222-01-alexander-granicus",
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-granicus-helmet-cleitus-save",
+      "style": "style1-magnates-collage",
+      "slot": 1,
+      "scheduled_local": "2026-12-22 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Alexander the Great nearly lost his life in his first big battle against Persia.\r\n\r\nIn 334 BC, at the Granicus River, he led his cavalry across the water in a helmet with white plumes that made him easy to spot. A Persian nobleman struck and split the helmet. Cleitus the Black cut the attacker down before the next blow landed.\r\n\r\nSo what did Alexander do to the man who saved his life?\r\n\r\n▶ See what happened next on YouTube: **The Paradigm** (`@theparadigmw`) — **Link in Bio** 🔗\r\n\r\n#AlexanderTheGreat #Granicus #AncientGreece #Macedon #Persia #HistoryReels #AncientHistory #HistoryFacts #MilitaryHistory #TheParadigm",
+      "yt_title": "Alexander The Great Nearly Died At The Granicus #shorts",
+      "yt_description": "At the Granicus River in 334 BC, a Persian blow split Alexander's helmet, and Cleitus the Black saved his life.\n\nWatch the full story: https://youtu.be/4MLLkbYCFro\n\n#AlexanderTheGreat #Granicus #AncientHistory #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261222-01-alexander-granicus.mp4",
+      "release_asset_id": 903554119,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261222-01-alexander-granicus_cover.jpg",
+      "cover_asset_id": 903554882,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261222-01-alexander-granicus_yt.mp4",
+      "yt_asset_id": 903554954,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "AlexanderTheGreat_Style1_Granicus_31s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_Style1_Granicus_31s_Cover.jpg",
+      "yt_filename": "AlexanderTheGreat_Style1_Granicus_31s_YTShort.mp4",
+      "yt_short_id": "cegeWrRCo4A",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-22T17:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
