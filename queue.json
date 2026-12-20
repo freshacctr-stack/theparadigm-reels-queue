@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T00:16:01.062Z",
+  "updated_at": "2026-12-20T00:18:53.123Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -591,7 +591,10 @@
       "yt_short_id": "D6BMOhT2-K4",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-20T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "2faNPyMwqAM",
+      "yt_related_attached_at": "2026-12-20T00:16:54.731Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261220-02-plato-cave-allegory",
@@ -620,7 +623,10 @@
       "yt_short_id": "YWNo7DCmwfM",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-21T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "2faNPyMwqAM",
+      "yt_related_attached_at": "2026-12-20T00:17:33.189Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261221-01-plato-noble-lie",
@@ -649,7 +655,10 @@
       "yt_short_id": "T3pWxcdgHeU",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-21T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "2faNPyMwqAM",
+      "yt_related_attached_at": "2026-12-20T00:18:12.387Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261222-02-plato-ghost-behind-socrates",
@@ -678,7 +687,10 @@
       "yt_short_id": "veHn1Uf9AMs",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-23T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "2faNPyMwqAM",
+      "yt_related_attached_at": "2026-12-20T00:18:49.195Z",
+      "yt_related_attached_by": "attach_related_video"
     }
   ]
 }
