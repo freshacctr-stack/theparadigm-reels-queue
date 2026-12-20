@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T00:15:22.851Z",
+  "updated_at": "2026-12-20T00:16:01.062Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -674,7 +674,11 @@
       "published_at": null,
       "video_filename": "Plato_Style2_GhostBehindSocrates_31s_Reel.mp4",
       "cover_filename": "Plato_Style2_GhostBehindSocrates_31s_Cover.jpg",
-      "yt_filename": "Plato_Style2_GhostBehindSocrates_31s_YTShort.mp4"
+      "yt_filename": "Plato_Style2_GhostBehindSocrates_31s_YTShort.mp4",
+      "yt_short_id": "veHn1Uf9AMs",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-23T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
