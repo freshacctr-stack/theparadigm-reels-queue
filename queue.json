@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T20:48:05.856Z",
+  "updated_at": "2026-12-21T01:13:36.228Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -618,9 +618,9 @@
       "cover_asset_id": 908292578,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261220-02-plato-cave-allegory_yt.mp4",
       "yt_asset_id": 908292645,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1797815616228",
+      "published_at": "2026-12-21T01:13:36.228Z",
       "video_filename": "Plato_Style2_CaveAllegory_31s_Reel.mp4",
       "cover_filename": "Plato_Style2_CaveAllegory_31s_Cover.jpg",
       "yt_filename": "Plato_Style2_CaveAllegory_31s_YTShort.mp4",
@@ -630,7 +630,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "2faNPyMwqAM",
       "yt_related_attached_at": "2026-12-20T00:17:33.189Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-21T01:13:36.228Z"
     },
     {
       "id": "reel-20261221-01-plato-noble-lie",
