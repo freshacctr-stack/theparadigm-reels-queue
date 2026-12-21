@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:14:12.204Z",
+  "updated_at": "2026-12-21T13:14:47.531Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -658,10 +658,10 @@
       "video_filename": "Plato_Style3_NobleLie_35s_Reel.mp4",
       "cover_filename": "Plato_Style3_NobleLie_35s_Cover.jpg",
       "yt_filename": "Plato_Style3_NobleLie_35s_YTShort.mp4",
-      "yt_short_id": "T3pWxcdgHeU",
+      "yt_short_id": "vd4sqzWeHhM",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-21T17:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "2faNPyMwqAM",
       "yt_related_attached_at": "2026-12-20T00:18:12.387Z",
       "yt_related_attached_by": "attach_related_video",
