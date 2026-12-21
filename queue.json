@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:50:09.748Z",
+  "updated_at": "2026-12-21T13:51:08.843Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -558,10 +558,10 @@
       "video_filename": "AlexanderTheGreat_Style3_Granicus_36s_Reel.mp4",
       "cover_filename": "AlexanderTheGreat_Style3_Granicus_36s_Cover.jpg",
       "yt_filename": "AlexanderTheGreat_Style3_Granicus_36s_YTShort.mp4",
-      "yt_short_id": "cegeWrRCo4A",
+      "yt_short_id": "dJaIgMTKySw",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-22T17:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "4MLLkbYCFro",
       "yt_related_attached_at": "2026-12-18T23:43:58.618Z",
       "yt_related_attached_by": "attach_related_video",
