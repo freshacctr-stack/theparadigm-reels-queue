@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T00:51:44.389Z",
+  "updated_at": "2026-12-22T03:11:04.752Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -774,11 +774,11 @@
       "yt_title": "He Refused To Bow To Alexander The Great #shorts",
       "yt_description": "Callisthenes, a relative of Aristotle, spoke against bowing to Alexander in 327 BCE. He was later accused of inspiring a plot against the king. Ancient sources disagree on how he died.\n\nWatch the full story: https://youtu.be/-h3uw7C1nR0\n\n#Callisthenes #Aristotle #AlexanderTheGreat #History #shorts",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261223-02-aristotle-refused-to-bow.mp4",
-      "release_asset_id": 918112176,
+      "release_asset_id": 919246918,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261223-02-aristotle-refused-to-bow_cover.jpg",
       "cover_asset_id": 918113412,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261223-02-aristotle-refused-to-bow_yt.mp4",
-      "yt_asset_id": 918113492,
+      "yt_asset_id": 919247326,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
@@ -788,7 +788,8 @@
       "yt_short_id": "s2slDrZNDDU",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-24T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": false,
+      "media_replaced_at": "2026-12-22T03:11:04.750Z"
     },
     {
       "id": "reel-20261224-01-aristotle-home-wiped-out",
