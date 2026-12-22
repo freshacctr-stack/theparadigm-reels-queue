@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T14:37:31.253Z",
+  "updated_at": "2026-12-22T14:37:43.541Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -925,7 +925,11 @@
       "published_at": null,
       "video_filename": "Socrates_Style2_DeliumRetreat_34s_Reel.mp4",
       "cover_filename": "Socrates_Style2_DeliumRetreat_34s_Cover.jpg",
-      "yt_filename": "Socrates_Style2_DeliumRetreat_34s_YTShort.mp4"
+      "yt_filename": "Socrates_Style2_DeliumRetreat_34s_YTShort.mp4",
+      "yt_short_id": "xmjX-D7_7dE",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-26T00:00:00.000Z",
+      "yt_related_attached": false
     },
     {
       "id": "reel-20261226-01-alexander-philip-wedding-murder",
