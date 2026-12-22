@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T22:12:30.687Z",
+  "updated_at": "2026-12-22T00:51:44.389Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -548,9 +548,9 @@
       "cover_asset_id": 903552914,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261221-02-socrates-children-in-court_yt.mp4",
       "yt_asset_id": 903553042,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1797900704388",
+      "published_at": "2026-12-22T00:51:44.389Z",
       "video_filename": "Socrates_Style2_ChildrenInCourt_31s_Reel.mp4",
       "cover_filename": "Socrates_Style2_ChildrenInCourt_31s_Cover.jpg",
       "yt_filename": "Socrates_Style2_ChildrenInCourt_31s_YTShort.mp4",
@@ -560,7 +560,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "kij7R6vVNgg",
       "yt_related_attached_at": "2026-12-18T23:43:20.005Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-22T00:51:44.388Z"
     },
     {
       "id": "reel-20261222-01-alexander-granicus",
