@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T03:11:53.860Z",
+  "updated_at": "2026-12-22T14:26:41.461Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -153,6 +153,13 @@
       "moment_key": "aristotle-natural-slaves",
       "style": "style3-framed-map",
       "produced_at": "2026-12-21"
+    },
+    {
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-ships-over-land",
+      "style": "style2-yumurta-map",
+      "produced_at": "2026-12-22"
     }
   ],
   "items": [
@@ -848,6 +855,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261224-02-mehmed-ships-over-land",
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-ships-over-land",
+      "style": "style2-yumurta-map",
+      "slot": 2,
+      "scheduled_local": "2026-12-25 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "He was twenty-one, and he sailed his war fleet over a hill.\r\n\r\nIn April 1453, a giant iron chain closed the harbor of Constantinople to Mehmed II. So he had a road of greased logs built across the hills, and his men dragged nearly seventy ships over dry land in a single operation. One Greek writer of the time says the crews sat inside with the sails open, rowing the air.\r\n\r\nGenius or madness?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#MehmedTheConqueror #Constantinople #OttomanEmpire #HistoryReels #TheParadigm",
+      "yt_title": "He Sailed His War Fleet Over a Hill #shorts",
+      "yt_description": "Constantinople, 1453. An iron chain blocked the harbor, so 21-year-old Mehmed II dragged nearly seventy ships over dry land and dropped them behind the chain.\n\nWatch the full story: https://youtu.be/mSSNoqmYtpw\n\n#MehmedTheConqueror #Constantinople #OttomanEmpire #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land.mp4",
+      "release_asset_id": 922063875,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land_cover.jpg",
+      "cover_asset_id": 922064434,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land_yt.mp4",
+      "yt_asset_id": 922064540,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "MehmedTheConqueror_Style2_ShipsOverLand_35s_Reel.mp4",
+      "cover_filename": "MehmedTheConqueror_Style2_ShipsOverLand_35s_Cover.jpg",
+      "yt_filename": "MehmedTheConqueror_Style2_ShipsOverLand_35s_YTShort.mp4"
     }
   ]
 }
