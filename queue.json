@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T14:37:43.541Z",
+  "updated_at": "2026-12-22T14:37:58.160Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -954,7 +954,11 @@
       "published_at": null,
       "video_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_Reel.mp4",
       "cover_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_Cover.jpg",
-      "yt_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_YTShort.mp4"
+      "yt_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_YTShort.mp4",
+      "yt_short_id": "qh2ZXhXfSPQ",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-26T17:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
