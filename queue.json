@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T20:39:04.596Z",
+  "updated_at": "2026-12-23T00:26:27.253Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -782,7 +782,10 @@
       "yt_short_id": "JEZ-dDHXk50",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-23T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "-h3uw7C1nR0",
+      "yt_related_attached_at": "2026-12-23T00:24:34.822Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261223-02-aristotle-refused-to-bow",
@@ -811,8 +814,11 @@
       "yt_short_id": "WB8TVIv9S-k",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-24T00:00:00.000Z",
-      "yt_related_attached": false,
-      "media_replaced_at": "2026-12-22T03:11:04.750Z"
+      "yt_related_attached": true,
+      "media_replaced_at": "2026-12-22T03:11:04.750Z",
+      "yt_related_video_id": "-h3uw7C1nR0",
+      "yt_related_attached_at": "2026-12-23T00:25:10.450Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261224-01-aristotle-home-wiped-out",
@@ -841,7 +847,10 @@
       "yt_short_id": "5P7eQL1_q4k",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-24T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "-h3uw7C1nR0",
+      "yt_related_attached_at": "2026-12-23T00:25:47.805Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261225-01-aristotle-born-to-be-slaves",
@@ -870,7 +879,10 @@
       "yt_short_id": "UyflholAByE",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "-h3uw7C1nR0",
+      "yt_related_attached_at": "2026-12-23T00:26:23.634Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261224-02-mehmed-ships-over-land",
