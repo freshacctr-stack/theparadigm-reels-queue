@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:13:26.509Z",
+  "updated_at": "2026-12-23T03:14:43.379Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -179,6 +179,13 @@
       "figure": "Plato",
       "youtube_video_id": "2faNPyMwqAM",
       "moment_key": "plato-diogenes-chicken",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-23"
+    },
+    {
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-poison-letter-physician",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-23"
     }
@@ -1047,6 +1054,31 @@
       "yt_related_video_id": "2faNPyMwqAM",
       "yt_related_attached_at": "2026-12-23T03:13:22.831Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20261227-01-alexander-poison-letter-physician",
+      "figure": "Alexander the Great",
+      "youtube_video_id": "4MLLkbYCFro",
+      "moment_key": "alexander-poison-letter-physician",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-27 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Alexander the Great was warned that his medicine was poison. He drank it anyway.\r\n\r\nIn 333 BC, Alexander fell dangerously ill after swimming in the ice-cold river Cydnus. Only one doctor, Philip, dared to treat him. Then a letter from his general Parmenio said Persia had bribed Philip to kill him. Alexander handed the doctor the letter and drank the cup while he was reading it.\r\n\r\nWould you have trusted him?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#AlexanderTheGreat #AncientHistory #Macedon #HistoryReels #TheParadigm",
+      "yt_title": "Alexander Drank It After Being Warned It Was Poison #shorts",
+      "yt_description": "A letter told Alexander the Great that his doctor had been paid to poison him. He handed the doctor the letter and drank the medicine anyway.\n\nWatch the full story: https://youtu.be/4MLLkbYCFro\n\nSources: Plutarch, Alexander 19; Arrian, Anabasis 2.4.\n\n#AlexanderTheGreat #AncientHistory #Persia #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-alexander-poison-letter-physician.mp4",
+      "release_asset_id": 925452947,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-alexander-poison-letter-physician_cover.jpg",
+      "cover_asset_id": 925453568,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-alexander-poison-letter-physician_yt.mp4",
+      "yt_asset_id": 925453615,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "AlexanderTheGreat_FullCartoon_PoisonLetter_42s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_FullCartoon_PoisonLetter_42s_Cover.jpg",
+      "yt_filename": "AlexanderTheGreat_FullCartoon_PoisonLetter_42s_YTShort.mp4"
     }
   ]
 }
