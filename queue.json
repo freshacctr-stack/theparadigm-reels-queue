@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:29:03.991Z",
+  "updated_at": "2026-12-23T02:31:28.342Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -974,32 +974,36 @@
       "figure": "Alexander the Great",
       "youtube_video_id": "4MLLkbYCFro",
       "moment_key": "alexander-philip-wedding-murder",
-      "style": "style3-framed-map",
+      "style": "style4-fullscreen-cartoon",
       "slot": 1,
       "scheduled_local": "2026-12-26 18:00",
       "timezone": "Europe/Berlin",
-      "caption": "Alexander's father was murdered at a wedding, by his own bodyguard.\r\n\r\nIn 336 BC, Philip II of Macedon celebrated his daughter's wedding in the theater of Aegae. He walked in wearing a white cloak and told his guards to stay back. Then Pausanias, one of his own bodyguards, rushed in with a dagger. Ancient writers blamed Alexander's mother, Olympias, and some even suspected Alexander.\r\n\r\nWho do you think was behind it?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#AlexanderTheGreat #PhilipII #Macedon #HistoryReels #TheParadigm",
+      "caption": "Alexander's father was murdered at a wedding, by his own bodyguard.\n\nIn 336 BC, Philip II of Macedon celebrated his daughter's wedding in the theater of Aegae. He walked in wearing a white cloak and told his guards to stay back. Then Pausanias, one of his own bodyguards, rushed in with a dagger. Ancient writers blamed Alexander's mother, Olympias, and some even suspected Alexander.\n\nWho do you think was behind it?\n\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\n\n#AlexanderTheGreat #PhilipII #Macedon #HistoryReels #TheParadigm",
       "yt_title": "Alexander's Father Was Murdered at a Wedding #shorts",
-      "yt_description": "In 336 BC, Philip II of Macedon told his guards to stay back at his daughter's wedding. His own bodyguard, Pausanias, killed him with a dagger, and twenty-year-old Alexander became king.\n\nWatch the full story: https://youtu.be/4MLLkbYCFro\n\nImages: André Castaigne (1899); early 20th-century book illustration; bust of Philip II, Ny Carlsberg Glyptotek; bust of Alexander, British Museum; Parthenon frieze, British Museum; Olympias medallion and Procession of Twelve Gods, Walters Art Museum (public domain).\n\n#AlexanderTheGreat #PhilipII #AncientHistory #History #shorts",
+      "yt_description": "In 336 BC, Philip II of Macedon told his guards to stay back at his daughter's wedding. His own bodyguard, Pausanias, killed him with a dagger, and twenty-year-old Alexander became king.\n\nWatch the full story: https://youtu.be/4MLLkbYCFro\n\nSources: Diodorus Siculus 16.91-94; Plutarch, Alexander 10-11.\n\n#AlexanderTheGreat #PhilipII #AncientHistory #History #shorts",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-alexander-philip-wedding-murder.mp4",
-      "release_asset_id": 922119461,
+      "release_asset_id": 925280849,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-alexander-philip-wedding-murder_cover.jpg",
-      "cover_asset_id": 922120895,
+      "cover_asset_id": 925281840,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-alexander-philip-wedding-murder_yt.mp4",
-      "yt_asset_id": 922120976,
+      "yt_asset_id": 925281422,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
-      "video_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_Reel.mp4",
-      "cover_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_Cover.jpg",
-      "yt_filename": "AlexanderTheGreat_Style3_PhilipWeddingMurder_35s_YTShort.mp4",
+      "video_filename": "AlexanderTheGreat_FullCartoon_PhilipWeddingMurder_42s_Reel.mp4",
+      "cover_filename": "AlexanderTheGreat_FullCartoon_PhilipWeddingMurder_42s_Cover.jpg",
+      "yt_filename": "AlexanderTheGreat_FullCartoon_PhilipWeddingMurder_42s_YTShort.mp4",
       "yt_short_id": "qh2ZXhXfSPQ",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T17:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "4MLLkbYCFro",
       "yt_related_attached_at": "2026-12-22T14:39:52.327Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "yt_replaced_ids": [
+        "qh2ZXhXfSPQ"
+      ],
+      "media_replaced_at": "2026-12-23T02:31:28.339Z"
     }
   ]
 }
