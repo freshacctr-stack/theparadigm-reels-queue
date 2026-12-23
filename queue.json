@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T16:49:58.090Z",
+  "updated_at": "2026-12-23T17:41:24.350Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -803,9 +803,9 @@
       "cover_asset_id": 918109454,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261223-01-aristotle-poison-rumor_yt.mp4",
       "yt_asset_id": 918109552,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798047684350",
+      "published_at": "2026-12-23T17:41:24.350Z",
       "video_filename": "Aristotle_Style3_DidAristotlePoison_36s_Reel.mp4",
       "cover_filename": "Aristotle_Style3_DidAristotlePoison_36s_Cover.jpg",
       "yt_filename": "Aristotle_Style3_DidAristotlePoison_36s_YTShort.mp4",
@@ -815,7 +815,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "-h3uw7C1nR0",
       "yt_related_attached_at": "2026-12-23T00:24:34.822Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-23T17:41:24.350Z"
     },
     {
       "id": "reel-20261223-02-aristotle-refused-to-bow",
