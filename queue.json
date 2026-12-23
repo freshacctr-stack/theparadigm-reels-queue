@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:00:28.790Z",
+  "updated_at": "2026-12-23T02:01:05.911Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -813,10 +813,10 @@
       "video_filename": "Aristotle_FullCartoon_RefusedToBow_44s_Reel.mp4",
       "cover_filename": "Aristotle_FullCartoon_RefusedToBow_44s_Cover.jpg",
       "yt_filename": "Aristotle_FullCartoon_RefusedToBow_44s_YTShort.mp4",
-      "yt_short_id": "WB8TVIv9S-k",
+      "yt_short_id": "EwC32cI4DMo",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-24T00:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "media_replaced_at": "2026-12-23T02:00:28.789Z",
       "yt_related_video_id": "-h3uw7C1nR0",
       "yt_related_attached_at": "2026-12-23T00:25:10.450Z",
