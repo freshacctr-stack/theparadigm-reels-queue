@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:16:50.816Z",
+  "updated_at": "2026-12-23T03:17:12.663Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1117,7 +1117,11 @@
       "published_at": null,
       "video_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_Reel.mp4",
       "cover_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_Cover.jpg",
-      "yt_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_YTShort.mp4"
+      "yt_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_YTShort.mp4",
+      "yt_short_id": "VmhC-PMItf8",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-28T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
