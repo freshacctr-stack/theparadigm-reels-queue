@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:11:51.818Z",
+  "updated_at": "2026-12-23T03:12:16.476Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1039,7 +1039,11 @@
       "published_at": null,
       "video_filename": "Plato_FullCartoon_PluckedChicken_42s_Reel.mp4",
       "cover_filename": "Plato_FullCartoon_PluckedChicken_42s_Cover.jpg",
-      "yt_filename": "Plato_FullCartoon_PluckedChicken_42s_YTShort.mp4"
+      "yt_filename": "Plato_FullCartoon_PluckedChicken_42s_YTShort.mp4",
+      "yt_short_id": "XjftTcJm9cw",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-27T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
