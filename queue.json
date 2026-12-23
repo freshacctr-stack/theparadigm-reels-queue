@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:55:34.361Z",
+  "updated_at": "2026-12-23T03:11:51.818Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -174,6 +174,13 @@
       "moment_key": "alexander-philip-wedding-murder",
       "style": "style3-framed-map",
       "produced_at": "2026-12-22"
+    },
+    {
+      "figure": "Plato",
+      "youtube_video_id": "2faNPyMwqAM",
+      "moment_key": "plato-diogenes-chicken",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-23"
     }
   ],
   "items": [
@@ -1008,6 +1015,31 @@
         "PsrpzSklepI"
       ],
       "media_replaced_at": "2026-12-23T02:53:45.013Z"
+    },
+    {
+      "id": "reel-20261226-02-plato-diogenes-chicken",
+      "figure": "Plato",
+      "youtube_video_id": "2faNPyMwqAM",
+      "moment_key": "plato-diogenes-chicken",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2026-12-27 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Plato was humiliated in his own school by a plucked chicken.\r\n\r\nAncient writers tell us Plato defined a human as an animal with two legs and no feathers. Everyone applauded. Then Diogenes, the philosopher who slept in a giant jar, plucked a chicken, carried it into class and said: here is Plato's human. The definition had to be updated with \"broad nails.\"\r\n\r\nWho won this one, Plato or Diogenes?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Plato #Diogenes #Philosophy #AncientGreece #TheParadigm",
+      "yt_title": "Plato Was Humiliated by a Plucked Chicken #shorts",
+      "yt_description": "Plato said a human is an animal with two legs and no feathers. Diogenes answered with a plucked chicken, and the definition had to be fixed.\n\nWatch the full story: https://youtu.be/2faNPyMwqAM\n\nSources: Diogenes Laertius, Lives of the Eminent Philosophers 6.40; Diogenes Laertius 6.23-24.\n\n#Plato #Diogenes #Philosophy #AncientGreece #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-plato-diogenes-chicken.mp4",
+      "release_asset_id": 925442556,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-plato-diogenes-chicken_cover.jpg",
+      "cover_asset_id": 925443016,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-plato-diogenes-chicken_yt.mp4",
+      "yt_asset_id": 925443114,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Plato_FullCartoon_PluckedChicken_42s_Reel.mp4",
+      "cover_filename": "Plato_FullCartoon_PluckedChicken_42s_Cover.jpg",
+      "yt_filename": "Plato_FullCartoon_PluckedChicken_42s_YTShort.mp4"
     }
   ]
 }
