@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:20:37.157Z",
+  "updated_at": "2026-12-23T03:38:15.766Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -939,17 +939,17 @@
       "yt_title": "He Sailed His War Fleet Over a Hill #shorts",
       "yt_description": "Constantinople, 1453. An iron chain blocked the harbor, so 21-year-old Mehmed II dragged nearly seventy ships over dry land and dropped them behind the chain.\n\nWatch the full story: https://youtu.be/mSSNoqmYtpw\n\nSources: Kritoboulos, History of Mehmed the Conqueror 172-176; Nicolo Barbaro, Diary of the Siege of Constantinople, 20-22 April 1453; Leonard of Chios, Letter on the fall of Constantinople.\n\n#MehmedTheConqueror #Constantinople #OttomanEmpire #History #shorts",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land.mp4",
-      "release_asset_id": 925341892,
+      "release_asset_id": 925543731,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land_cover.jpg",
-      "cover_asset_id": 925343309,
+      "cover_asset_id": 925545101,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261224-02-mehmed-ships-over-land_yt.mp4",
-      "yt_asset_id": 925342617,
+      "yt_asset_id": 925544518,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
-      "video_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v2_44s_Reel.mp4",
-      "cover_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v2_44s_Cover.jpg",
-      "yt_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v2_44s_YTShort.mp4",
+      "video_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_Reel.mp4",
+      "cover_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_Cover.jpg",
+      "yt_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_YTShort.mp4",
       "yt_short_id": "5_QNJn0Q4Ho",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T00:00:00.000Z",
@@ -959,9 +959,10 @@
       "yt_related_attached_by": "attach_related_video",
       "yt_replaced_ids": [
         "Y0EZKYdHVYA",
-        "cGGaIKFvWhk"
+        "cGGaIKFvWhk",
+        "5_QNJn0Q4Ho"
       ],
-      "media_replaced_at": "2026-12-23T02:46:52.858Z"
+      "media_replaced_at": "2026-12-23T03:38:15.765Z"
     },
     {
       "id": "reel-20261225-02-socrates-delium-retreat",
