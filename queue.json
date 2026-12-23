@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:51:25.146Z",
+  "updated_at": "2026-12-23T02:51:40.848Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -959,10 +959,10 @@
       "video_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_Reel.mp4",
       "cover_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_Cover.jpg",
       "yt_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_YTShort.mp4",
-      "yt_short_id": "TxMtgG7TAIE",
+      "yt_short_id": "YQXAqsXy5QA",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T00:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "kij7R6vVNgg",
       "yt_related_attached_at": "2026-12-23T02:25:03.048Z",
       "yt_related_attached_by": "attach_related_video",
