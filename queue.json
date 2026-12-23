@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:49:32.779Z",
+  "updated_at": "2026-12-23T02:50:42.225Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -888,9 +888,9 @@
       "yt_short_id": "hZw9NC3Vi6E",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T17:00:00.000Z",
-      "yt_related_attached": false,
+      "yt_related_attached": true,
       "yt_related_video_id": "-h3uw7C1nR0",
-      "yt_related_attached_at": "2026-12-23T02:28:59.608Z",
+      "yt_related_attached_at": "2026-12-23T02:50:38.886Z",
       "yt_related_attached_by": "attach_related_video",
       "yt_replaced_ids": [
         "UyflholAByE",
