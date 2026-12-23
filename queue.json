@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:27:43.706Z",
+  "updated_at": "2026-12-23T02:28:01.916Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -885,10 +885,10 @@
       "video_filename": "Aristotle_FullCartoon_BornToBeSlaves_41s_Reel.mp4",
       "cover_filename": "Aristotle_FullCartoon_BornToBeSlaves_41s_Cover.jpg",
       "yt_filename": "Aristotle_FullCartoon_BornToBeSlaves_41s_YTShort.mp4",
-      "yt_short_id": "UyflholAByE",
+      "yt_short_id": "pf4GNEKvfec",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T17:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "-h3uw7C1nR0",
       "yt_related_attached_at": "2026-12-23T00:26:23.634Z",
       "yt_related_attached_by": "attach_related_video",
