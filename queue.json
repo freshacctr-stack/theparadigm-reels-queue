@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:18:23.532Z",
+  "updated_at": "2026-12-23T03:19:17.683Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -193,6 +193,13 @@
       "figure": "Mehmed the Conqueror",
       "youtube_video_id": "mSSNoqmYtpw",
       "moment_key": "mehmed-orban-cannon",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-23"
+    },
+    {
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-refused-prison-escape",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-23"
     }
@@ -1125,6 +1132,31 @@
       "yt_related_video_id": "mSSNoqmYtpw",
       "yt_related_attached_at": "2026-12-23T03:18:19.951Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20261228-01-socrates-refused-prison-escape",
+      "figure": "Socrates",
+      "youtube_video_id": "kij7R6vVNgg",
+      "moment_key": "socrates-refused-prison-escape",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-28 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Socrates could have walked off death row. He said no.\r\n\r\nIn 399 BC, his friend Crito came to his cell before sunrise. The escape was planned and the money was ready. But Socrates wanted to talk it through first. He said he had lived under the laws of Athens for seventy years, and that answering a wrong with another wrong is still wrong. Soon after, he drank the poison.\r\n\r\nWould you have stayed?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Socrates #Philosophy #AncientGreece #Athens #TheParadigm",
+      "yt_title": "Socrates Could Have Escaped Death Row. He Said No #shorts",
+      "yt_description": "Crito had the money and the plan to get Socrates out of prison. Socrates wanted to debate it first, and then he refused to go.\n\nWatch the full story: https://youtu.be/kij7R6vVNgg\n\nSources: Plato, Crito; Plato, Phaedo 116-118.\n\n#Socrates #Philosophy #AncientGreece #Athens #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-socrates-refused-prison-escape.mp4",
+      "release_asset_id": 925470524,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-socrates-refused-prison-escape_cover.jpg",
+      "cover_asset_id": 925470831,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-socrates-refused-prison-escape_yt.mp4",
+      "yt_asset_id": 925470905,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Socrates_FullCartoon_RefusedToEscape_42s_Reel.mp4",
+      "cover_filename": "Socrates_FullCartoon_RefusedToEscape_42s_Cover.jpg",
+      "yt_filename": "Socrates_FullCartoon_RefusedToEscape_42s_YTShort.mp4"
     }
   ]
 }
