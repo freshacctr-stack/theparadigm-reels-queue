@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:38:15.766Z",
+  "updated_at": "2026-12-23T03:38:40.427Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -950,10 +950,10 @@
       "video_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_Reel.mp4",
       "cover_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_Cover.jpg",
       "yt_filename": "MehmedTheConqueror_FullCartoon_ShipsOverLand_v3_45s_YTShort.mp4",
-      "yt_short_id": "5_QNJn0Q4Ho",
+      "yt_short_id": "lpBJf334u6E",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-25T00:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "mSSNoqmYtpw",
       "yt_related_attached_at": "2026-12-23T02:48:20.969Z",
       "yt_related_attached_by": "attach_related_video",
