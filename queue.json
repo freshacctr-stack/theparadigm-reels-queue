@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:50:42.225Z",
+  "updated_at": "2026-12-23T02:51:25.146Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -948,17 +948,17 @@
       "yt_title": "Everyone Ran From the Battle. Socrates Walked #shorts",
       "yt_description": "Athens lost the Battle of Delium in 424 BC and its soldiers ran for their lives. Socrates walked away so calmly that nobody dared to attack him.\n\nWatch the full story: https://youtu.be/kij7R6vVNgg\n\nSources: Plato, Symposium 220e-221c; Plato, Laches 181b; Thucydides 4.89-101; Plato, Apology.\n\n#Socrates #AncientGreece #Alcibiades #History #shorts",
       "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-socrates-delium-retreat.mp4",
-      "release_asset_id": 925245286,
+      "release_asset_id": 925361773,
       "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-socrates-delium-retreat_cover.jpg",
-      "cover_asset_id": 925246136,
+      "cover_asset_id": 925362547,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-socrates-delium-retreat_yt.mp4",
-      "yt_asset_id": 925245701,
+      "yt_asset_id": 925362200,
       "status": "queued",
       "ig_media_id": null,
       "published_at": null,
-      "video_filename": "Socrates_FullCartoon_DeliumRetreat_42s_Reel.mp4",
-      "cover_filename": "Socrates_FullCartoon_DeliumRetreat_42s_Cover.jpg",
-      "yt_filename": "Socrates_FullCartoon_DeliumRetreat_42s_YTShort.mp4",
+      "video_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_Reel.mp4",
+      "cover_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_Cover.jpg",
+      "yt_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_YTShort.mp4",
       "yt_short_id": "TxMtgG7TAIE",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T00:00:00.000Z",
@@ -967,9 +967,10 @@
       "yt_related_attached_at": "2026-12-23T02:25:03.048Z",
       "yt_related_attached_by": "attach_related_video",
       "yt_replaced_ids": [
-        "xmjX-D7_7dE"
+        "xmjX-D7_7dE",
+        "TxMtgG7TAIE"
       ],
-      "media_replaced_at": "2026-12-23T02:23:35.548Z"
+      "media_replaced_at": "2026-12-23T02:51:25.144Z"
     },
     {
       "id": "reel-20261226-01-alexander-philip-wedding-murder",
