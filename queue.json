@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:16:18.034Z",
+  "updated_at": "2026-12-23T03:16:50.816Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -186,6 +186,13 @@
       "figure": "Alexander the Great",
       "youtube_video_id": "4MLLkbYCFro",
       "moment_key": "alexander-poison-letter-physician",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-23"
+    },
+    {
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-orban-cannon",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-23"
     }
@@ -1086,6 +1093,31 @@
       "yt_related_video_id": "4MLLkbYCFro",
       "yt_related_attached_at": "2026-12-23T03:16:14.230Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20261227-02-mehmed-orban-cannon",
+      "figure": "Mehmed the Conqueror",
+      "youtube_video_id": "mSSNoqmYtpw",
+      "moment_key": "mehmed-orban-cannon",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2026-12-28 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "The emperor could not afford him, so he built a giant cannon for the enemy.\r\n\r\nIn 1452, a Hungarian cannon maker named Orban offered his skills to Constantinople. The emperor could not pay him, so he went to Mehmed and built the giant gun that battered the city's famous walls in 1453. Some accounts say Orban was killed when a cannon exploded during the siege, but historians are not sure.\r\n\r\nWas this the most expensive \"no\" in history?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#MehmedTheConqueror #Constantinople #Ottoman #HistoryReels #TheParadigm",
+      "yt_title": "The Emperor Turned Him Down, So He Armed the Enemy #shorts",
+      "yt_description": "Orban offered his cannons to the emperor of Constantinople first. The emperor could not afford him, so he built a giant gun for Mehmed the Conqueror instead.\n\nWatch the full story: https://youtu.be/mSSNoqmYtpw\n\nSources: Doukas, Historia Turco-Byzantina; Laonikos Chalkokondyles, Histories; Steven Runciman, The Fall of Constantinople 1453, pp. 77-78.\n\n#MehmedTheConqueror #Constantinople #Ottoman #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-02-mehmed-orban-cannon.mp4",
+      "release_asset_id": 925460505,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-02-mehmed-orban-cannon_cover.jpg",
+      "cover_asset_id": 925461310,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-02-mehmed-orban-cannon_yt.mp4",
+      "yt_asset_id": 925461394,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_Reel.mp4",
+      "cover_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_Cover.jpg",
+      "yt_filename": "MehmedTheConqueror_FullCartoon_OrbanCannon_45s_YTShort.mp4"
     }
   ]
 }
