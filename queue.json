@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T03:15:02.095Z",
+  "updated_at": "2026-12-23T03:16:18.034Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1082,7 +1082,10 @@
       "yt_short_id": "QGWP9zOvaUw",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-27T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "4MLLkbYCFro",
+      "yt_related_attached_at": "2026-12-23T03:16:14.230Z",
+      "yt_related_attached_by": "attach_related_video"
     }
   ]
 }
