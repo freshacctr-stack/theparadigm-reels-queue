@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T02:04:18.770Z",
+  "updated_at": "2026-12-23T02:04:42.384Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -849,10 +849,10 @@
       "video_filename": "Aristotle_FullCartoon_HomeWipedOut_44s_Reel.mp4",
       "cover_filename": "Aristotle_FullCartoon_HomeWipedOut_44s_Cover.jpg",
       "yt_filename": "Aristotle_FullCartoon_HomeWipedOut_44s_YTShort.mp4",
-      "yt_short_id": "5P7eQL1_q4k",
+      "yt_short_id": "tykiT4425Is",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-24T17:00:00.000Z",
-      "yt_related_attached": true,
+      "yt_related_attached": false,
       "yt_related_video_id": "-h3uw7C1nR0",
       "yt_related_attached_at": "2026-12-23T00:25:47.805Z",
       "yt_related_attached_by": "attach_related_video",
