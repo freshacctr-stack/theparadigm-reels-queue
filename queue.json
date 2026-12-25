@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:37:26.958Z",
+  "updated_at": "2026-12-25T17:37:55.834Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -221,6 +221,13 @@
       "figure": "Napoleon",
       "youtube_video_id": "yKkj0D8CbzI",
       "moment_key": "napoleon-duke-enghien-grave-before-trial",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-25"
+    },
+    {
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-jaffa-plague-painting",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-25"
     }
@@ -1288,6 +1295,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-27T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261227-01-napoleon-jaffa-plague-painting",
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-jaffa-plague-painting",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-27 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Napoleon ordered a giant painting of himself touching plague victims. His own secretary said he never saw it happen.\r\n\r\nIn 1799, plague was killing French soldiers in Jaffa. Five years later, a huge painting by Antoine-Jean Gros showed Napoleon calmly touching a sick man. Bourrienne, his secretary, wrote that he never saw him touch any of the infected. But the army's chief doctor, Desgenettes, said Napoleon helped carry a victim. The two men may be describing different visits.\r\n\r\nWho do you believe?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Napoleon #ArtHistory #FrenchHistory #HistoryReels #TheParadigm",
+      "yt_title": "Napoleon’s Most Heroic Painting Had One Big Problem #shorts",
+      "yt_description": "A famous painting shows Napoleon touching plague victims in Jaffa. His secretary never saw it happen, and the army's chief doctor told another story. The two men may be describing different visits.\n\nWatch the full story: https://youtu.be/yKkj0D8CbzI\n\nSources: Bourrienne, Memoirs of Napoleon Bonaparte; Desgenettes, Histoire medicale de l’armee d’Orient; Antoine-Jean Gros, Bonaparte Visiting the Plague Victims of Jaffa, 1804.\n\n#Napoleon #ArtHistory #FrenchHistory #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-napoleon-jaffa-plague-painting.mp4",
+      "release_asset_id": 941884621,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-napoleon-jaffa-plague-painting_cover.jpg",
+      "cover_asset_id": 941885764,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-01-napoleon-jaffa-plague-painting_yt.mp4",
+      "yt_asset_id": 941885835,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Napoleon_FullCartoon_JaffaPainting_42s_Reel.mp4",
+      "cover_filename": "Napoleon_FullCartoon_JaffaPainting_42s_Cover.jpg",
+      "yt_filename": "Napoleon_FullCartoon_JaffaPainting_42s_YTShort.mp4"
     }
   ]
 }
