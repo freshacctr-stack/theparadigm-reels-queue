@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:37:10.165Z",
+  "updated_at": "2026-12-25T17:37:26.958Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1283,7 +1283,11 @@
       "published_at": null,
       "video_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_Reel.mp4",
       "cover_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_Cover.jpg",
-      "yt_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_YTShort.mp4"
+      "yt_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_YTShort.mp4",
+      "yt_short_id": "2wCgkAUmduU",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-27T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
