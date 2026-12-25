@@ -1,17 +1,18 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:38:11.934Z",
+  "updated_at": "2026-12-25T17:40:58.000Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
-    "kij7R6vVNgg"
+    "kij7R6vVNgg",
+    "yKkj0D8CbzI"
   ],
   "new_video_boost": {
     "active": false,
     "youtube_video_id": null,
     "title": null,
     "days_remaining": 0,
-    "note": "Socrates kij7R6vVNgg: 4 reels queued for 2026-12-18/19 (ET days)"
+    "note": "Napoleon yKkj0D8CbzI: 4 reels queued for 2026-12-26 01:00 to 2026-12-27 18:00 (Berlin). Do not make extra new-video reels for it."
   },
   "used_moments": [
     {
@@ -1009,7 +1010,7 @@
       "moment_key": "socrates-delium-retreat",
       "style": "style4-fullscreen-cartoon",
       "slot": 2,
-      "scheduled_local": "2026-12-26 01:00",
+      "scheduled_local": "2026-12-29 01:00",
       "timezone": "Europe/Berlin",
       "caption": "The battle was lost. Everyone ran. Socrates walked.\n\nIn 424 BC, Athens was crushed at Delium and nearly a thousand of its men died. According to Plato, Socrates left the field slowly, calmly watching friend and enemy, and nobody touched him. A young Athenian on horseback saw it all. His name was Alcibiades.\n\nCould you stay that calm?\n\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\n\n#Socrates #AncientGreece #Alcibiades #HistoryReels #TheParadigm",
       "yt_title": "Everyone Ran From the Battle. Socrates Walked #shorts",
@@ -1028,7 +1029,7 @@
       "yt_filename": "Socrates_FullCartoon_DeliumRetreat_v2_42s_YTShort.mp4",
       "yt_short_id": "YQXAqsXy5QA",
       "yt_status": "scheduled",
-      "yt_publish_at": "2026-12-26T00:00:00.000Z",
+      "yt_publish_at": "2026-12-29T00:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "kij7R6vVNgg",
       "yt_related_attached_at": "2026-12-23T02:52:48.536Z",
@@ -1046,7 +1047,7 @@
       "moment_key": "alexander-philip-wedding-murder",
       "style": "style4-fullscreen-cartoon",
       "slot": 1,
-      "scheduled_local": "2026-12-26 18:00",
+      "scheduled_local": "2026-12-29 18:00",
       "timezone": "Europe/Berlin",
       "caption": "Alexander's father was murdered at a wedding, by his own bodyguard.\n\nIn 336 BC, Philip II of Macedon celebrated his daughter's wedding in the theater of Aegae. He walked in wearing a white cloak and told his guards to stay back. Then Pausanias, one of his own bodyguards, rushed in with a dagger. Ancient writers blamed Alexander's mother, Olympias, and some even suspected Alexander.\n\nWhat would you do with a kingdom at twenty?\n\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\n\n#AlexanderTheGreat #PhilipII #Macedon #HistoryReels #TheParadigm",
       "yt_title": "Alexander's Father Was Murdered at a Wedding #shorts",
@@ -1065,7 +1066,7 @@
       "yt_filename": "AlexanderTheGreat_FullCartoon_PhilipWeddingMurder_v3_43s_YTShort.mp4",
       "yt_short_id": "xv9Jf-9xH34",
       "yt_status": "scheduled",
-      "yt_publish_at": "2026-12-26T17:00:00.000Z",
+      "yt_publish_at": "2026-12-29T17:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "4MLLkbYCFro",
       "yt_related_attached_at": "2026-12-23T03:43:55.389Z",
@@ -1084,7 +1085,7 @@
       "moment_key": "plato-diogenes-chicken",
       "style": "style4-fullscreen-cartoon",
       "slot": 2,
-      "scheduled_local": "2026-12-27 01:00",
+      "scheduled_local": "2026-12-30 01:00",
       "timezone": "Europe/Berlin",
       "caption": "Plato was humiliated in his own school by a plucked chicken.\r\n\r\nAncient writers tell us Plato defined a human as an animal with two legs and no feathers. Everyone applauded. Then Diogenes, the philosopher who slept in a giant jar, plucked a chicken, carried it into class and said: here is Plato's human. The definition had to be updated with \"broad nails.\"\r\n\r\nWho won this one, Plato or Diogenes?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Plato #Diogenes #Philosophy #AncientGreece #TheParadigm",
       "yt_title": "Plato Was Humiliated by a Plucked Chicken #shorts",
@@ -1103,7 +1104,7 @@
       "yt_filename": "Plato_FullCartoon_PluckedChicken_42s_YTShort.mp4",
       "yt_short_id": "XjftTcJm9cw",
       "yt_status": "scheduled",
-      "yt_publish_at": "2026-12-27T00:00:00.000Z",
+      "yt_publish_at": "2026-12-30T00:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "2faNPyMwqAM",
       "yt_related_attached_at": "2026-12-23T03:13:22.831Z",
@@ -1116,7 +1117,7 @@
       "moment_key": "alexander-poison-letter-physician",
       "style": "style4-fullscreen-cartoon",
       "slot": 1,
-      "scheduled_local": "2026-12-27 18:00",
+      "scheduled_local": "2026-12-30 18:00",
       "timezone": "Europe/Berlin",
       "caption": "Alexander the Great was warned that his medicine was poison. He drank it anyway.\r\n\r\nIn 333 BC, Alexander fell dangerously ill after swimming in the ice-cold river Cydnus. Only one doctor, Philip, dared to treat him. Then a letter from his general Parmenio said Persia had bribed Philip to kill him. Alexander handed the doctor the letter and drank the cup while he was reading it.\r\n\r\nWould you have trusted him?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#AlexanderTheGreat #AncientHistory #Macedon #HistoryReels #TheParadigm",
       "yt_title": "Alexander Drank It After Being Warned It Was Poison #shorts",
@@ -1135,7 +1136,7 @@
       "yt_filename": "AlexanderTheGreat_FullCartoon_PoisonLetter_42s_YTShort.mp4",
       "yt_short_id": "QGWP9zOvaUw",
       "yt_status": "scheduled",
-      "yt_publish_at": "2026-12-27T17:00:00.000Z",
+      "yt_publish_at": "2026-12-30T17:00:00.000Z",
       "yt_related_attached": true,
       "yt_related_video_id": "4MLLkbYCFro",
       "yt_related_attached_at": "2026-12-23T03:16:14.230Z",
