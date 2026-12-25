@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:37:55.834Z",
+  "updated_at": "2026-12-25T17:38:11.934Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1319,7 +1319,11 @@
       "published_at": null,
       "video_filename": "Napoleon_FullCartoon_JaffaPainting_42s_Reel.mp4",
       "cover_filename": "Napoleon_FullCartoon_JaffaPainting_42s_Cover.jpg",
-      "yt_filename": "Napoleon_FullCartoon_JaffaPainting_42s_YTShort.mp4"
+      "yt_filename": "Napoleon_FullCartoon_JaffaPainting_42s_YTShort.mp4",
+      "yt_short_id": "qIB-ta_Qiro",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-27T17:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
