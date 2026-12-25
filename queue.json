@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T16:43:45.810Z",
+  "updated_at": "2026-12-25T17:34:32.053Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -913,9 +913,9 @@
       "cover_asset_id": 925353334,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-01-aristotle-born-to-be-slaves_yt.mp4",
       "yt_asset_id": 925352878,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798220072053",
+      "published_at": "2026-12-25T17:34:32.053Z",
       "video_filename": "Aristotle_FullCartoon_BornToBeSlaves_v2_41s_Reel.mp4",
       "cover_filename": "Aristotle_FullCartoon_BornToBeSlaves_v2_41s_Cover.jpg",
       "yt_filename": "Aristotle_FullCartoon_BornToBeSlaves_v2_41s_YTShort.mp4",
@@ -930,7 +930,9 @@
         "UyflholAByE",
         "pf4GNEKvfec"
       ],
-      "media_replaced_at": "2026-12-23T02:49:12.518Z"
+      "media_replaced_at": "2026-12-23T02:49:12.518Z",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-25T17:34:32.053Z"
     },
     {
       "id": "reel-20261224-02-mehmed-ships-over-land",
