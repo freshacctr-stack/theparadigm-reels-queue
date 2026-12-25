@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:36:32.954Z",
+  "updated_at": "2026-12-25T17:36:51.295Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1247,7 +1247,11 @@
       "published_at": null,
       "video_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_Reel.mp4",
       "cover_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_Cover.jpg",
-      "yt_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_YTShort.mp4"
+      "yt_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_YTShort.mp4",
+      "yt_short_id": "HfZ_13Ork6k",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-26T17:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
