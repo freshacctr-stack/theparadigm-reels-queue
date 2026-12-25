@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:34:32.053Z",
+  "updated_at": "2026-12-25T17:35:53.719Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -202,6 +202,13 @@
       "moment_key": "socrates-refused-prison-escape",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-23"
+    },
+    {
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-will-accused-killers",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-25"
     }
   ],
   "items": [
@@ -1180,6 +1187,31 @@
       "yt_related_video_id": "kij7R6vVNgg",
       "yt_related_attached_at": "2026-12-23T03:20:33.510Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20261225-02-napoleon-will-accused-killers",
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-will-accused-killers",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2026-12-26 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Napoleon accused his killers in his own will, while he was still alive.\r\n\r\nIn April 1821, a prisoner on the island of Saint Helena, he wrote that he was dying before his time, murdered by the English oligarchy and its hired assassin. He died three weeks later. His doctors found a large stomach ulcer, and most historians today point to cancer. But locks of his hair survived, and in the 1960s scientists tested them for poison.\r\n\r\nDo you think he was right?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Napoleon #SaintHelena #FrenchHistory #HistoryReels #TheParadigm",
+      "yt_title": "Napoleon Accused His Killers While He Was Still Alive #shorts",
+      "yt_description": "Three weeks before he died on Saint Helena, Napoleon wrote in his will that he was being murdered. Then, about 140 years later, scientists tested his hair.\n\nWatch the full story: https://youtu.be/yKkj0D8CbzI\n\nSources: Will of Napoleon, 15 April 1821 (Fondation Napoleon, napoleon.org); Autopsy reports, May 1821; Forshufvud, Smith and Wassen, Nature, 1961; INFN hair study, 2008.\n\n#Napoleon #SaintHelena #FrenchHistory #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-napoleon-will-accused-killers.mp4",
+      "release_asset_id": 941876414,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-napoleon-will-accused-killers_cover.jpg",
+      "cover_asset_id": 941877308,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261225-02-napoleon-will-accused-killers_yt.mp4",
+      "yt_asset_id": 941877374,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Napoleon_FullCartoon_WillAccusedKillers_41s_Reel.mp4",
+      "cover_filename": "Napoleon_FullCartoon_WillAccusedKillers_41s_Cover.jpg",
+      "yt_filename": "Napoleon_FullCartoon_WillAccusedKillers_41s_YTShort.mp4"
     }
   ]
 }
