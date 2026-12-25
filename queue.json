@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:36:51.295Z",
+  "updated_at": "2026-12-25T17:37:10.165Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -214,6 +214,13 @@
       "figure": "Napoleon",
       "youtube_video_id": "yKkj0D8CbzI",
       "moment_key": "napoleon-dared-soldiers-shoot-laffrey",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-25"
+    },
+    {
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-duke-enghien-grave-before-trial",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-25"
     }
@@ -1252,6 +1259,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261226-02-napoleon-duke-enghien-grave",
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-duke-enghien-grave-before-trial",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2026-12-27 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "This prince's grave was dug before his trial was over.\r\n\r\nIn March 1804, Napoleon was told that a royal prince was plotting against him. French soldiers crossed the border into Baden at night and grabbed the Duke of Enghien. At the castle of Vincennes, the man in charge later said he had been told to have a hole dug before the prince even arrived. The trial was held that same night, with no lawyer. By morning, the duke was dead.\r\n\r\nWas this justice, or a message to the other kings?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Napoleon #FrenchHistory #Royalty #HistoryReels #TheParadigm",
+      "yt_title": "They Dug This Prince’s Grave Before His Trial Was Over #shorts",
+      "yt_description": "In 1804, French soldiers grabbed the Duke of Enghien across the border. His trial took one night, and his grave was already waiting.\n\nWatch the full story: https://youtu.be/yKkj0D8CbzI\n\nSources: Bourrienne, Memoirs of Napoleon Bonaparte, with the account of Harel, commander of Vincennes; Fondation Napoleon, napoleon.org, on the trial of the Duke of Enghien.\n\n#Napoleon #DukeOfEnghien #FrenchHistory #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-napoleon-duke-enghien-grave.mp4",
+      "release_asset_id": 941882303,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-napoleon-duke-enghien-grave_cover.jpg",
+      "cover_asset_id": 941882779,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-02-napoleon-duke-enghien-grave_yt.mp4",
+      "yt_asset_id": 941882824,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_Reel.mp4",
+      "cover_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_Cover.jpg",
+      "yt_filename": "Napoleon_FullCartoon_GraveBeforeTrial_41s_YTShort.mp4"
     }
   ]
 }
