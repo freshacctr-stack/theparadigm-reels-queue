@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T17:36:11.530Z",
+  "updated_at": "2026-12-25T17:36:32.954Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -207,6 +207,13 @@
       "figure": "Napoleon",
       "youtube_video_id": "yKkj0D8CbzI",
       "moment_key": "napoleon-will-accused-killers",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-25"
+    },
+    {
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-dared-soldiers-shoot-laffrey",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-25"
     }
@@ -1216,6 +1223,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261226-01-napoleon-dared-soldiers-shoot",
+      "figure": "Napoleon",
+      "youtube_video_id": "yKkj0D8CbzI",
+      "moment_key": "napoleon-dared-soldiers-shoot-laffrey",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-26 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Napoleon walked straight up to the soldiers sent to stop him, and dared them to shoot.\r\n\r\nIn March 1815, he had just slipped away from the island of Elba with about a thousand men. Near Grenoble, the king's troops blocked his road. Napoleon walked out in front of their muskets and opened his coat. Nobody fired. They joined him instead, and thirteen days later he was back in Paris.\r\n\r\nWould you have pulled the trigger?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Napoleon #HundredDays #FrenchHistory #HistoryReels #TheParadigm",
+      "yt_title": "Napoleon Dared His Own Soldiers to Shoot Him #shorts",
+      "yt_description": "In March 1815, the king sent soldiers to stop Napoleon on his way back from Elba. He opened his coat and dared them to shoot. The exact words differ between the accounts.\n\nWatch the full story: https://youtu.be/yKkj0D8CbzI\n\nSources: Bourrienne, Memoirs of Napoleon Bonaparte; Accounts of the meeting at Laffrey, 7 March 1815.\n\n#Napoleon #Elba #FrenchHistory #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-napoleon-dared-soldiers-shoot.mp4",
+      "release_asset_id": 941879731,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-napoleon-dared-soldiers-shoot_cover.jpg",
+      "cover_asset_id": 941880140,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261226-01-napoleon-dared-soldiers-shoot_yt.mp4",
+      "yt_asset_id": 941880190,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_Reel.mp4",
+      "cover_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_Cover.jpg",
+      "yt_filename": "Napoleon_FullCartoon_DaredThemToShoot_42s_YTShort.mp4"
     }
   ]
 }
