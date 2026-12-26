@@ -267,6 +267,20 @@
       "moment_key": "machiavelli-longcut-banquet-in-hell",
       "style": "longcut-documentary",
       "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-longcut-six-times",
+      "style": "longcut-documentary",
+      "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-longcut-borgia-trap",
+      "style": "longcut-documentary",
+      "produced_at": "2026-12-26"
     }
   ],
   "items": [
@@ -1521,6 +1535,56 @@
       "yt_short_id": "w6E12nqhE_E",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-28T21:00:00.000Z",
+      "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261228-04-machiavelli-six-times",
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-longcut-six-times",
+      "style": "longcut-documentary",
+      "slot": 0,
+      "scheduled_local": "2026-12-28 10:00",
+      "timezone": "Europe/Berlin",
+      "local_video_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_SixTimes_40s_Reel.mp4",
+      "local_cover_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_SixTimes_40s_Cover.jpg",
+      "local_yt_video_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_SixTimes_40s_YTShort.mp4",
+      "caption": "Six times they hauled him up by his arms. Six times they let him fall.\n\nIn February 1513, Niccolò Machiavelli was arrested in Florence, accused of plotting against the Medici. The torture was called the strappado: hands tied behind the back, a rope, a drop that stopped just above the floor. He confessed nothing.\n\nWithin the same year he wrote The Prince.\n\nWould you have stayed silent?\n\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\n\nMusic: \"Tiburtina\" by Schwartzy, \"The Anunnaki Return\" by Jesse Gallagher, \"Drifting Memories\" by The Mini Vandals (YouTube Audio Library)\n\n#Machiavelli #ThePrince #Renaissance #HistoryReels #TheParadigm",
+      "yt_title": "They Dropped Machiavelli Six Times. He Confessed Nothing #shorts",
+      "yt_description": "In February 1513, Machiavelli was accused of plotting against the Medici and dropped on a rope six times. He confessed nothing. What he wrote next is still read today.\n\nWatch the full story: https://youtu.be/WpcJ4JpU_gw\n\nMusic: \"Tiburtina\" by Schwartzy, \"The Anunnaki Return\" by Jesse Gallagher, \"Drifting Memories\" by The Mini Vandals (YouTube Audio Library)\n\nDramatized retelling with AI-generated visuals and an AI-generated voice, combined with public domain archive images.\n\n#Machiavelli #ThePrince #Renaissance #History #shorts",
+      "video_url": null,
+      "status": "yt_only",
+      "ig_status": "not_queued_no_trigger_at_this_hour",
+      "ig_media_id": null,
+      "published_at": null,
+      "yt_short_id": "Rq6a5nIeo-8",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-28T09:00:00.000Z",
+      "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261228-05-machiavelli-borgia-trap",
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-longcut-borgia-trap",
+      "style": "longcut-documentary",
+      "slot": 0,
+      "scheduled_local": "2026-12-28 14:00",
+      "timezone": "Europe/Berlin",
+      "local_video_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_BorgiaTrap_44s_Reel.mp4",
+      "local_cover_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_BorgiaTrap_44s_Cover.jpg",
+      "local_yt_video_path": "C:\\Users\\bahti\\Desktop\\Davinci Fertig\\READY VİDEOS\\Machiavelli\\Shorts 9x16 (uzun videodan)\\Machiavelli_LongCut_BorgiaTrap_44s_YTShort.mp4",
+      "caption": "They betrayed Cesare Borgia. He answered with warm letters.\n\nIn December 1502 he invited his rebel captains to make peace at Senigallia. They came. Vitellozzo Vitelli and Oliverotto da Fermo were strangled that same night. The two Orsini followed on 18 January 1503.\n\nMachiavelli was there as an envoy, and he wrote it all down.\n\nIs it better to be feared than loved?\n\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\n\nMusic: \"Deep Horrors\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ | \"The Anunnaki Return\" by Jesse Gallagher (YouTube Audio Library)\n\n#CesareBorgia #Machiavelli #Renaissance #HistoryReels #TheParadigm",
+      "yt_title": "How Cesare Borgia Erased the Men Who Betrayed Him #shorts",
+      "yt_description": "In December 1502, Cesare Borgia offered peace to the captains who had betrayed him. It was a trap, and Machiavelli was close enough to study it.\n\nWatch the full story: https://youtu.be/WpcJ4JpU_gw\n\nMusic: \"Deep Horrors\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ | \"The Anunnaki Return\" by Jesse Gallagher (YouTube Audio Library)\n\nDramatized retelling with AI-generated visuals and an AI-generated voice, combined with public domain archive images.\n\n#CesareBorgia #Machiavelli #Renaissance #History #shorts",
+      "video_url": null,
+      "status": "yt_only",
+      "ig_status": "not_queued_no_trigger_at_this_hour",
+      "ig_media_id": null,
+      "published_at": null,
+      "yt_short_id": "3-eyJc4fGbQ",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-28T13:00:00.000Z",
       "yt_related_attached": false
     }
   ]
