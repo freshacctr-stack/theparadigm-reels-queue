@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T18:46:33.311Z",
+  "updated_at": "2026-12-26T18:46:49.854Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1373,7 +1373,11 @@
       "published_at": null,
       "video_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_Cover.jpg",
-      "yt_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_YTShort.mp4"
+      "yt_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_YTShort.mp4",
+      "yt_short_id": "Xa5r7MNYwb8",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-28T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
