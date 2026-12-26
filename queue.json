@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T18:46:49.854Z",
+  "updated_at": "2026-12-26T18:47:21.475Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -237,6 +237,13 @@
       "figure": "Machiavelli",
       "youtube_video_id": "WpcJ4JpU_gw",
       "moment_key": "machiavelli-feared-or-loved-missing-half",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-prince-medici-dedication",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-26"
     }
@@ -1378,6 +1385,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-28T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261228-01-machiavelli-prince-medici-dedication",
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-prince-medici-dedication",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-28 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Machiavelli dedicated The Prince to the family that had thrown him in prison.\r\n\r\nThe Medici came back to Florence in 1512 and fired him. Three months later he was arrested and tortured. After his release he wrote The Prince, and the dedication goes to Lorenzo de' Medici, the grandson of the famous Lorenzo. On that same page he mentions how unfairly he is suffering. The job never came, and there is no proof that Lorenzo even read it. The book was printed in 1532, five years after Machiavelli died.\r\n\r\nSmart move, or desperate one?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Machiavelli #ThePrince #Medici #HistoryReels #TheParadigm",
+      "yt_title": "Machiavelli Wrote The Prince for the Family That Jailed Him #shorts",
+      "yt_description": "The Medici fired Machiavelli, arrested him and had him tortured. Then he put a Medici on the first page of The Prince. This Lorenzo is the grandson of Lorenzo the Magnificent.\n\nWatch the full story: https://youtu.be/WpcJ4JpU_gw\n\nSources: Niccolo Machiavelli, The Prince, Dedication to Lorenzo di Piero de’ Medici (W. K. Marriott translation, Project Gutenberg 1232); W. K. Marriott, introduction to The Prince.\n\n#Machiavelli #ThePrince #Medici #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-machiavelli-prince-medici-dedication.mp4",
+      "release_asset_id": 948051007,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-machiavelli-prince-medici-dedication_cover.jpg",
+      "cover_asset_id": 948052384,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-machiavelli-prince-medici-dedication_yt.mp4",
+      "yt_asset_id": 948052509,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_Reel.mp4",
+      "cover_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_Cover.jpg",
+      "yt_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_YTShort.mp4"
     }
   ]
 }
