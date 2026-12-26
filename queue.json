@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T18:48:32.835Z",
+  "updated_at": "2026-12-26T18:48:52.552Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -251,6 +251,13 @@
       "figure": "Machiavelli",
       "youtube_video_id": "WpcJ4JpU_gw",
       "moment_key": "machiavelli-savonarola-ashes-first-job",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-dressed-for-the-dead-vettori-letter",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-26"
     }
@@ -1450,6 +1457,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-29T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261229-01-machiavelli-dressed-for-the-dead",
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-dressed-for-the-dead-vettori-letter",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2026-12-29 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Every evening, Machiavelli took off his muddy clothes, put on his court robes, and talked to dead people.\r\n\r\nHe describes it in a letter to his friend Francesco Vettori, dated 10 December 1513. By day he caught birds on his farm and argued over games at the local inn. At night he read the great writers of the ancient world, asked them why they did what they did, and said they answered him. For four hours, he wrote, he felt no weariness. His notes from those nights became The Prince.\r\n\r\nWho would you talk to?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Machiavelli #ThePrince #Books #HistoryReels #TheParadigm",
+      "yt_title": "Why Machiavelli Dressed Up Every Night to Talk to the Dead #shorts",
+      "yt_description": "After losing his job, Machiavelli spent his days on a farm. Every night he put on his court robes and talked to the great men of Rome through his books.\n\nWatch the full story: https://youtu.be/WpcJ4JpU_gw\n\nSources: Machiavelli, letter to Francesco Vettori, 10 December 1513 (quoted in W. K. Marriott’s introduction to The Prince, Project Gutenberg 1232).\n\n#Machiavelli #ThePrince #Books #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261229-01-machiavelli-dressed-for-the-dead.mp4",
+      "release_asset_id": 948058317,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261229-01-machiavelli-dressed-for-the-dead_cover.jpg",
+      "cover_asset_id": 948058787,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261229-01-machiavelli-dressed-for-the-dead_yt.mp4",
+      "yt_asset_id": 948058862,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_Reel.mp4",
+      "cover_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_Cover.jpg",
+      "yt_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_YTShort.mp4"
     }
   ]
 }
