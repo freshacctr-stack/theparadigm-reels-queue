@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T18:48:15.735Z",
+  "updated_at": "2026-12-26T18:48:32.835Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1445,7 +1445,11 @@
       "published_at": null,
       "video_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Cover.jpg",
-      "yt_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_YTShort.mp4"
+      "yt_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_YTShort.mp4",
+      "yt_short_id": "cWhNgUGyLKc",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2026-12-29T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
