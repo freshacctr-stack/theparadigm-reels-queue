@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T18:47:36.747Z",
+  "updated_at": "2026-12-26T18:48:15.735Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -244,6 +244,13 @@
       "figure": "Machiavelli",
       "youtube_video_id": "WpcJ4JpU_gw",
       "moment_key": "machiavelli-prince-medici-dedication",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-savonarola-ashes-first-job",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-26"
     }
@@ -1414,6 +1421,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-28T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20261228-02-machiavelli-savonarola-ashes",
+      "figure": "Machiavelli",
+      "youtube_video_id": "WpcJ4JpU_gw",
+      "moment_key": "machiavelli-savonarola-ashes-first-job",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2026-12-29 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Florence burned its prophet. About four weeks later, it gave Machiavelli a top job.\r\n\r\nThe monk Savonarola had the city under his spell, and people burned mirrors, wigs and paintings in his famous bonfire of 1497. Young Machiavelli listened to his sermons and was not convinced. In a letter from March 1498, he wrote that the monk changes with the times and colors his lies. In May, Savonarola was hanged and burned, and his ashes went into the river Arno. In June, Machiavelli was hired at 29.\r\n\r\nWould you have seen through him?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Machiavelli #Savonarola #Florence #HistoryReels #TheParadigm",
+      "yt_title": "Florence Burned a Prophet, Then Hired Machiavelli #shorts",
+      "yt_description": "In May 1498, Florence executed the monk it used to worship. About four weeks later, the city hired a 29-year-old named Machiavelli.\n\nWatch the full story: https://youtu.be/WpcJ4JpU_gw\n\nSources: Machiavelli, letter to Ricciardo Becchi, 9 March 1498; Niccolo Machiavelli, The Prince, chapter 6 (W. K. Marriott translation, Project Gutenberg 1232).\n\n#Machiavelli #Savonarola #Florence #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-02-machiavelli-savonarola-ashes.mp4",
+      "release_asset_id": 948054600,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-02-machiavelli-savonarola-ashes_cover.jpg",
+      "cover_asset_id": 948055686,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-02-machiavelli-savonarola-ashes_yt.mp4",
+      "yt_asset_id": 948055758,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Reel.mp4",
+      "cover_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Cover.jpg",
+      "yt_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_YTShort.mp4"
     }
   ]
 }
