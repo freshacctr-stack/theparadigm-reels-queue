@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T00:50:17.223Z",
+  "updated_at": "2026-12-26T00:52:22.247Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1237,9 +1237,12 @@
       "yt_short_id": "lquAicXBSo4",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T00:00:00.000Z",
-      "yt_related_attached": false,
+      "yt_related_attached": true,
       "ig_status": "published",
-      "ig_published_at": "2026-12-26T00:50:17.223Z"
+      "ig_published_at": "2026-12-26T00:50:17.223Z",
+      "yt_related_video_id": "yKkj0D8CbzI",
+      "yt_related_attached_at": "2026-12-26T00:06:33.302Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261226-01-napoleon-dared-soldiers-shoot",
@@ -1268,7 +1271,10 @@
       "yt_short_id": "HfZ_13Ork6k",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-26T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "yKkj0D8CbzI",
+      "yt_related_attached_at": "2026-12-26T00:07:22.267Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261226-02-napoleon-duke-enghien-grave",
@@ -1297,7 +1303,10 @@
       "yt_short_id": "2wCgkAUmduU",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-27T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "yKkj0D8CbzI",
+      "yt_related_attached_at": "2026-12-26T00:08:07.657Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261227-01-napoleon-jaffa-plague-painting",
@@ -1326,7 +1335,10 @@
       "yt_short_id": "qIB-ta_Qiro",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-27T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "yKkj0D8CbzI",
+      "yt_related_attached_at": "2026-12-26T00:08:50.687Z",
+      "yt_related_attached_by": "attach_related_video"
     }
   ]
 }
