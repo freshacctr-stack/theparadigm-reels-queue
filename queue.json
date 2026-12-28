@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T00:52:20.265Z",
+  "updated_at": "2026-12-28T00:53:55.085Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1423,9 +1423,12 @@
       "yt_short_id": "Xa5r7MNYwb8",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-28T00:00:00.000Z",
-      "yt_related_attached": false,
+      "yt_related_attached": true,
       "ig_status": "published",
-      "ig_published_at": "2026-12-28T00:52:20.264Z"
+      "ig_published_at": "2026-12-28T00:52:20.264Z",
+      "yt_related_video_id": "WpcJ4JpU_gw",
+      "yt_related_attached_at": "2026-12-28T00:53:51.216Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20261228-01-machiavelli-prince-medici-dedication",
