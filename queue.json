@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T16:52:53.646Z",
+  "updated_at": "2026-12-28T17:43:21.643Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1448,9 +1448,9 @@
       "cover_asset_id": 948052384,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-01-machiavelli-prince-medici-dedication_yt.mp4",
       "yt_asset_id": 948052509,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798479801643",
+      "published_at": "2026-12-28T17:43:21.643Z",
       "video_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_Cover.jpg",
       "yt_filename": "Machiavelli_FullCartoon_GiftToTheMedici_40s_YTShort.mp4",
@@ -1460,7 +1460,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "WpcJ4JpU_gw",
       "yt_related_attached_at": "2026-12-28T00:56:55.707Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-28T17:43:21.643Z"
     },
     {
       "id": "reel-20261228-02-machiavelli-savonarola-ashes",
