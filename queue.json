@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T20:36:36.330Z",
+  "updated_at": "2026-12-28T21:41:24.618Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1546,9 +1546,9 @@
       "cover_asset_id": 948065099,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-03-machiavelli-banquet-in-hell_yt.mp4",
       "yt_asset_id": 948065163,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798494084618",
+      "published_at": "2026-12-28T21:41:24.618Z",
       "video_filename": "mhell_ig.mp4",
       "cover_filename": "Machiavelli_LongCut_BanquetInHell_42s_Cover.jpg",
       "yt_filename": "Machiavelli_LongCut_BanquetInHell_42s_YTShort.mp4",
@@ -1559,7 +1559,9 @@
       "media_replaced_at": "2026-12-26T18:57:36.404Z",
       "yt_related_video_id": "WpcJ4JpU_gw",
       "yt_related_attached_at": "2026-12-28T00:58:06.128Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-28T21:41:24.618Z"
     },
     {
       "id": "reel-20261228-04-machiavelli-six-times",
