@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T20:30:17.081Z",
+  "updated_at": "2026-12-28T00:52:20.265Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1414,16 +1414,18 @@
       "cover_asset_id": 948048615,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261227-02-machiavelli-feared-or-loved_yt.mp4",
       "yt_asset_id": 948048692,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798419140264",
+      "published_at": "2026-12-28T00:52:20.265Z",
       "video_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_Cover.jpg",
       "yt_filename": "Machiavelli_FullCartoon_FearedOrLoved_43s_YTShort.mp4",
       "yt_short_id": "Xa5r7MNYwb8",
       "yt_status": "scheduled",
       "yt_publish_at": "2026-12-28T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": false,
+      "ig_status": "published",
+      "ig_published_at": "2026-12-28T00:52:20.264Z"
     },
     {
       "id": "reel-20261228-01-machiavelli-prince-medici-dedication",
