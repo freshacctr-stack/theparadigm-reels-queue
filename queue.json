@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T16:50:09.218Z",
+  "updated_at": "2026-12-29T17:40:55.777Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1516,9 +1516,9 @@
       "cover_asset_id": 948058787,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261229-01-machiavelli-dressed-for-the-dead_yt.mp4",
       "yt_asset_id": 948058862,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798566055777",
+      "published_at": "2026-12-29T17:40:55.777Z",
       "video_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_Cover.jpg",
       "yt_filename": "Machiavelli_FullCartoon_DressedForTheDead_43s_YTShort.mp4",
@@ -1528,7 +1528,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "WpcJ4JpU_gw",
       "yt_related_attached_at": "2026-12-28T00:59:54.663Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-29T17:40:55.777Z"
     },
     {
       "id": "reel-20261228-03-machiavelli-banquet-in-hell",
