@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T23:38:18.060Z",
+  "updated_at": "2026-12-29T01:36:00.520Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1482,9 +1482,9 @@
       "cover_asset_id": 948055686,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20261228-02-machiavelli-savonarola-ashes_yt.mp4",
       "yt_asset_id": 948055758,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798508160520",
+      "published_at": "2026-12-29T01:36:00.520Z",
       "video_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Reel.mp4",
       "cover_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_Cover.jpg",
       "yt_filename": "Machiavelli_FullCartoon_SavonarolaAshes_41s_YTShort.mp4",
@@ -1494,7 +1494,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "WpcJ4JpU_gw",
       "yt_related_attached_at": "2026-12-28T00:59:00.831Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2026-12-29T01:36:00.520Z"
     },
     {
       "id": "reel-20261229-01-machiavelli-dressed-for-the-dead",
