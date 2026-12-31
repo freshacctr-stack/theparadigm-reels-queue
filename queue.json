@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:32:25.918Z",
+  "updated_at": "2026-12-31T17:33:19.400Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -336,6 +336,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-cleopatra-bed-sack",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-pirates-ransom",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1917,6 +1924,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-05T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270104-01-julius-caesar-pirates-ransom",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-pirates-ransom",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-04 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Pirates kidnapped Julius Caesar and asked for 20 talents of silver. He was insulted. He told them to ask for 50.\r\n\r\nHe was in his twenties, and he spent 38 days on their island acting like the boss. He told them to be quiet when he wanted to sleep, read them his poems, called them barbarians when they didn't clap, and promised to have them all executed. They laughed. Then the ransom arrived, he found some ships, came straight back and did it.\r\n\r\nWould you have believed him?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #AncientRome #Pirates #HistoryReels #TheParadigm",
+      "yt_title": "Pirates Kidnapped Julius Caesar and He Raised His Own Ransom #shorts",
+      "yt_description": "Cilician pirates captured the young Julius Caesar near the island of Pharmacusa and held him for 38 days. The story is told by Plutarch and Suetonius.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Plutarch, Caesar 2; Suetonius, Julius 4 and 74.\n\n#JuliusCaesar #AncientRome #Pirates #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-01-julius-caesar-pirates-ransom.mp4",
+      "release_asset_id": 979341331,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-01-julius-caesar-pirates-ransom_cover.jpg",
+      "cover_asset_id": 979341637,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-01-julius-caesar-pirates-ransom_yt.mp4",
+      "yt_asset_id": 979341713,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_PirateRansom_44s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_PirateRansom_44s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_PirateRansom_44s_YTShort.mp4"
     }
   ]
 }
