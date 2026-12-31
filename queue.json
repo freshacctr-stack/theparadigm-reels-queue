@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:20:43.809Z",
+  "updated_at": "2026-12-31T17:22:23.037Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -301,6 +301,13 @@
       "figure": "Genghis Khan",
       "youtube_video_id": "cOQrN5YnweI",
       "moment_key": "genghis-khan-jebe-arrow",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-qiu-chuji-immortality",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1737,6 +1744,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-03T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270103-02-genghis-khan-qiu-chuji-immortality",
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-qiu-chuji-immortality",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-04 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Genghis Khan heard about a monk who was supposedly 300 years old, and he wanted the recipe.\r\n\r\nThe monk was Qiu Chuji, a Taoist master from China. He was really in his seventies, and the trip to the Khan's camp took him about two years. When they met in 1222, Genghis asked for the medicine of eternal life. The old man told him the truth: there are ways to protect life, but there is no medicine for living forever. Genghis liked the honest answer and freed his monks from taxes. Both men died in the same summer, 1227.\r\n\r\nWould you have dared to say it?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#GenghisKhan #Taoism #Mongols #HistoryReels #TheParadigm",
+      "yt_title": "Genghis Khan Ordered a Monk to Make Him Immortal #shorts",
+      "yt_description": "The Taoist master Qiu Chuji, also called Changchun, traveled for about two years to meet Genghis Khan and told him there is no medicine for immortality.\n\nWatch the full story: https://youtu.be/cOQrN5YnweI\n\nSources: Li Zhichang, The Travels of an Alchemist (tr. Arthur Waley).\n\n#GenghisKhan #Taoism #Mongols #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-02-genghis-khan-qiu-chuji-immortality.mp4",
+      "release_asset_id": 979289753,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-02-genghis-khan-qiu-chuji-immortality_cover.jpg",
+      "cover_asset_id": 979291718,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-02-genghis-khan-qiu-chuji-immortality_yt.mp4",
+      "yt_asset_id": 979291810,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Genghis_Khan_FullCartoon_ImmortalMonk_44s_Reel.mp4",
+      "cover_filename": "Genghis_Khan_FullCartoon_ImmortalMonk_44s_Cover.jpg",
+      "yt_filename": "Genghis_Khan_FullCartoon_ImmortalMonk_44s_YTShort.mp4"
     }
   ]
 }
