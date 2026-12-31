@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T18:55:53.095Z",
+  "updated_at": "2026-12-31T18:59:33.488Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -372,6 +372,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-one-word-mutiny",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-445-day-year",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -2100,6 +2107,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-08T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270108-01-julius-caesar-445-day-year",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-445-day-year",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-08 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "The year 46 BC had 445 days, because Julius Caesar had to fix a broken calendar.\r\n\r\nThe old Roman year had 355 days, and priests were supposed to add an extra month now and then. They often skipped it, or used it to help their friends stay in office. The seasons drifted until the harvest festival no longer came at harvest time. So Caesar added three extra months to one single year, and then started a new system with 365 days and a leap day every fourth year. It was corrected a little in 1582, and we still use it.\r\n\r\nWould you want a year with fifteen months?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #LeapYear #AncientRome #HistoryReels #TheParadigm",
+      "yt_title": "Why Julius Caesar Made One Year Last 445 Days #shorts",
+      "yt_description": "Suetonius and Plutarch describe how Julius Caesar repaired the Roman calendar. The year 46 BC was stretched to 445 days, and the Julian calendar began on January 1, 45 BC.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Suetonius, Julius 40; Plutarch, Caesar 59; Cassius Dio 43.26; Censorinus, De die natali 20.\n\n#JuliusCaesar #LeapYear #AncientRome #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270108-01-julius-caesar-445-day-year.mp4",
+      "release_asset_id": 979710709,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270108-01-julius-caesar-445-day-year_cover.jpg",
+      "cover_asset_id": 979711273,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270108-01-julius-caesar-445-day-year_yt.mp4",
+      "yt_asset_id": 979711347,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_YTShort.mp4"
     }
   ]
 }
