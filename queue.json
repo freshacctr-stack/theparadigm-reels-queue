@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:13:43.290Z",
+  "updated_at": "2026-12-31T17:17:11.995Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -287,6 +287,13 @@
       "figure": "Genghis Khan",
       "youtube_video_id": "cOQrN5YnweI",
       "moment_key": "genghis-khan-lost-grave",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-begter-stolen-fish",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1665,6 +1672,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-01T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270101-02-genghis-khan-begter-stolen-fish",
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-begter-stolen-fish",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-02 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Before he was Genghis Khan, he was a hungry boy who killed his half brother. It started with a stolen fish.\r\n\r\nHis name was Temujin. His father was dead, his tribe had left the family behind, and they lived on roots and wild onions. When his half brother Begter snatched a fish from him, Temujin and his little brother Qasar took their bows. Begter did not run. He only asked them to spare his younger brother, Belgutei. The Mongols wrote the story down themselves, and in it his own mother calls her sons wild animals.\r\n\r\nWas it only about the fish?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#GenghisKhan #Mongols #Temujin #HistoryReels #TheParadigm",
+      "yt_title": "Genghis Khan Killed His Brother Over a Stolen Fish #shorts",
+      "yt_description": "The young Temujin and his brother Qasar shot their half brother Begter. The story comes from The Secret History of the Mongols.\n\nWatch the full story: https://youtu.be/cOQrN5YnweI\n\nSources: The Secret History of the Mongols, sections 76 to 78.\n\n#GenghisKhan #Mongols #Temujin #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-02-genghis-khan-begter-stolen-fish.mp4",
+      "release_asset_id": 979267890,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-02-genghis-khan-begter-stolen-fish_cover.jpg",
+      "cover_asset_id": 979269739,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-02-genghis-khan-begter-stolen-fish_yt.mp4",
+      "yt_asset_id": 979269820,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_Reel.mp4",
+      "cover_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_Cover.jpg",
+      "yt_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_YTShort.mp4"
     }
   ]
 }
