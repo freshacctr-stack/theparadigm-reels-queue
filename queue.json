@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:19:16.028Z",
+  "updated_at": "2026-12-31T17:20:43.809Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1732,7 +1732,11 @@
       "published_at": null,
       "video_filename": "Genghis_Khan_FullCartoon_JebeArrow_44s_Reel.mp4",
       "cover_filename": "Genghis_Khan_FullCartoon_JebeArrow_44s_Cover.jpg",
-      "yt_filename": "Genghis_Khan_FullCartoon_JebeArrow_44s_YTShort.mp4"
+      "yt_filename": "Genghis_Khan_FullCartoon_JebeArrow_44s_YTShort.mp4",
+      "yt_short_id": "GyVQbnj3ok0",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2027-01-03T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
