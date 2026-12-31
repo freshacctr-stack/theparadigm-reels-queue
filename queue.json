@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:27:09.542Z",
+  "updated_at": "2026-12-31T17:29:37.744Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -322,6 +322,13 @@
       "figure": "Genghis Khan",
       "youtube_video_id": "cOQrN5YnweI",
       "moment_key": "genghis-khan-tatars-linchpin",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-artemidorus-note",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1845,6 +1852,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-03T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270104-02-julius-caesar-artemidorus-note",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-artemidorus-note",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-05 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "The whole plot against Julius Caesar was written down, and he was holding it.\r\n\r\nOn March 15th, 44 BC, a Greek teacher named Artemidorus pushed through the crowd and gave him a note: read this alone, and quickly. Caesar tried, many times, but everybody on the street wanted something from him. So he walked into the Senate with the note still in his hand. Plutarch adds that some people said another man handed it over.\r\n\r\nDo you open the message right away, or later?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #IdesOfMarch #AncientRome #HistoryReels #TheParadigm",
+      "yt_title": "Julius Caesar Had the Murder Plot in His Hand #shorts",
+      "yt_description": "Plutarch says the Greek teacher Artemidorus of Cnidus gave Julius Caesar a written warning on the Ides of March, 44 BC. In another version, someone else handed it over.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Plutarch, Caesar 64-65.\n\n#JuliusCaesar #IdesOfMarch #AncientRome #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-02-julius-caesar-artemidorus-note.mp4",
+      "release_asset_id": 979323932,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-02-julius-caesar-artemidorus-note_cover.jpg",
+      "cover_asset_id": 979325241,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270104-02-julius-caesar-artemidorus-note_yt.mp4",
+      "yt_asset_id": 979325315,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_YTShort.mp4"
     }
   ]
 }
