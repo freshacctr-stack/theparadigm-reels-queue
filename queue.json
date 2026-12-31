@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:33:47.409Z",
+  "updated_at": "2026-12-31T17:34:55.586Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -343,6 +343,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-pirates-ransom",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-23-stab-wounds",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1953,6 +1960,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-04T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270105-02-julius-caesar-23-stab-wounds",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-23-stab-wounds",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-06 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Julius Caesar was stabbed 23 times. A doctor checked the body and said 22 of those wounds were not deadly.\r\n\r\nThe doctor was Antistius, and he blamed only the second one, in the chest. The killers had agreed that everyone had to strike, so nobody could back out later. They rushed in together and cut each other. Even Brutus was hit in the hand. And Caesar fought back with the only thing he had, his writing pen.\r\n\r\nDid you know about the pen?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #IdesOfMarch #AncientRome #HistoryReels #TheParadigm",
+      "yt_title": "23 Stab Wounds, but Only One Killed Julius Caesar #shorts",
+      "yt_description": "Suetonius reports that the physician Antistius examined the body of Julius Caesar and found only the second of 23 wounds, in the chest, to be deadly. It is often called the first recorded autopsy report.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Suetonius, Julius 82; Plutarch, Caesar 66 and Brutus 17; Appian, Civil Wars 2.117.\n\n#JuliusCaesar #IdesOfMarch #AncientRome #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-02-julius-caesar-23-stab-wounds.mp4",
+      "release_asset_id": 979347403,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-02-julius-caesar-23-stab-wounds_cover.jpg",
+      "cover_asset_id": 979349006,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-02-julius-caesar-23-stab-wounds_yt.mp4",
+      "yt_asset_id": 979349076,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_OneDeadlyWound_42s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_OneDeadlyWound_42s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_OneDeadlyWound_42s_YTShort.mp4"
     }
   ]
 }
