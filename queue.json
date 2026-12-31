@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T18:59:33.488Z",
+  "updated_at": "2026-12-31T18:59:49.874Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -2131,7 +2131,11 @@
       "published_at": null,
       "video_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_Reel.mp4",
       "cover_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_Cover.jpg",
-      "yt_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_YTShort.mp4"
+      "yt_filename": "Julius_Caesar_FullCartoon_445DayYear_44s_YTShort.mp4",
+      "yt_short_id": "XjQlN8ReuB0",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2027-01-08T17:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
