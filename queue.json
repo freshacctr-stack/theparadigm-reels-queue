@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:30:48.223Z",
+  "updated_at": "2026-12-31T17:31:58.184Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -329,6 +329,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-artemidorus-note",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-cleopatra-bed-sack",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1881,6 +1888,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-05T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270105-01-julius-caesar-cleopatra-bed-sack",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-cleopatra-bed-sack",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-05 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Cleopatra got to Julius Caesar inside a bag. The famous carpet is a later invention.\r\n\r\nIn 48 BC her brother had pushed her out of Egypt, and his men were watching the palace in Alexandria. So she came by small boat after dark, lay down in a sack for bedsheets, and her friend Apollodorus carried her inside. In the morning her brother found out, tore off his crown and shouted that he had been betrayed. Months later he drowned in the Nile, and she was queen again.\r\n\r\nBold or crazy?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#Cleopatra #JuliusCaesar #AncientEgypt #HistoryReels #TheParadigm",
+      "yt_title": "Cleopatra Snuck Into the Palace Inside a Bed Sack #shorts",
+      "yt_description": "Plutarch says Apollodorus the Sicilian carried Cleopatra to Julius Caesar in a sack for bedding in 48 BC. The carpet version came much later.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Plutarch, Caesar 48-49; Cassius Dio 42.34-43.\n\n#Cleopatra #JuliusCaesar #AncientEgypt #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-01-julius-caesar-cleopatra-bed-sack.mp4",
+      "release_asset_id": 979334452,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-01-julius-caesar-cleopatra-bed-sack_cover.jpg",
+      "cover_asset_id": 979336420,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270105-01-julius-caesar-cleopatra-bed-sack_yt.mp4",
+      "yt_asset_id": 979336467,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_CleopatraSack_44s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_CleopatraSack_44s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_CleopatraSack_44s_YTShort.mp4"
     }
   ]
 }
