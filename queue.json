@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:43:09.782Z",
+  "updated_at": "2026-12-31T17:44:08.869Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -357,6 +357,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-laurel-bald",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-et-tu-brute",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -2027,6 +2034,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-06T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270106-02-julius-caesar-et-tu-brute",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-et-tu-brute",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-07 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "The most famous last words in history come from a play.\r\n\r\nShakespeare made \"Et tu, Brute\" famous in 1599, more than sixteen hundred years after the murder. The Roman writer Suetonius says Caesar gave one groan and not a word. He adds that some people told another version, where Caesar saw Brutus and said in Greek: you too, my child? Then he pulled his toga over his face, and with his left hand pulled it down over his legs, so he would fall with dignity.\r\n\r\nWhich version do you believe?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #EtTuBrute #Shakespeare #HistoryReels #TheParadigm",
+      "yt_title": "Julius Caesar Never Said Et Tu Brute #shorts",
+      "yt_description": "\"Et tu, Brute\" became famous through the play Julius Caesar by William Shakespeare. Suetonius reports only a groan, and mentions the Greek words \"You too, my child?\" as a version told by others.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Suetonius, Julius 82; Plutarch, Caesar 66; William Shakespeare, Julius Caesar (1599), Act 3, Scene 1.\n\n#JuliusCaesar #EtTuBrute #Shakespeare #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270106-02-julius-caesar-et-tu-brute.mp4",
+      "release_asset_id": 979387755,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270106-02-julius-caesar-et-tu-brute_cover.jpg",
+      "cover_asset_id": 979389072,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270106-02-julius-caesar-et-tu-brute_yt.mp4",
+      "yt_asset_id": 979389137,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_EtTuBrute_43s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_EtTuBrute_43s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_EtTuBrute_43s_YTShort.mp4"
     }
   ]
 }
