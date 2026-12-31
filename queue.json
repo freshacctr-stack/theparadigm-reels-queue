@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:29:37.744Z",
+  "updated_at": "2026-12-31T17:30:48.223Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1876,7 +1876,11 @@
       "published_at": null,
       "video_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_Reel.mp4",
       "cover_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_Cover.jpg",
-      "yt_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_YTShort.mp4"
+      "yt_filename": "Julius_Caesar_FullCartoon_UnreadNote_43s_YTShort.mp4",
+      "yt_short_id": "aST4TZ728JA",
+      "yt_status": "scheduled",
+      "yt_publish_at": "2027-01-05T00:00:00.000Z",
+      "yt_related_attached": false
     }
   ]
 }
