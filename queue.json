@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:25:09.790Z",
+  "updated_at": "2026-12-31T17:26:43.839Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -315,6 +315,13 @@
       "figure": "Genghis Khan",
       "youtube_video_id": "cOQrN5YnweI",
       "moment_key": "genghis-khan-bukhara-mosque-speech",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-tatars-linchpin",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1809,6 +1816,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-02T17:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270103-01-genghis-khan-tatars-linchpin",
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-tatars-linchpin",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-03 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Genghis Khan measured his prisoners against a wagon wheel. Too tall meant death.\r\n\r\nIn 1202 he finally defeated the Tatars, and the family council decided to kill every man taller than the linchpin of a cart, the pin that holds the wheel. Then his half brother Belgutei told the prisoners about the plan. They fought back, and many Mongols died. As punishment, Belgutei was no longer allowed to sit in the big family councils.\r\n\r\nDid he say it by accident?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#GenghisKhan #Mongols #Tatars #HistoryReels #TheParadigm",
+      "yt_title": "Genghis Khan Used a Wagon Wheel to Decide Who Lived #shorts",
+      "yt_description": "In 1202 the Tatars were measured against the linchpin of a cart. The story, including the secret that slipped out, is in The Secret History of the Mongols.\n\nWatch the full story: https://youtu.be/cOQrN5YnweI\n\nSources: The Secret History of the Mongols, sections 154 to 156.\n\n#GenghisKhan #Mongols #Tatars #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-01-genghis-khan-tatars-linchpin.mp4",
+      "release_asset_id": 979312454,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-01-genghis-khan-tatars-linchpin_cover.jpg",
+      "cover_asset_id": 979313274,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270103-01-genghis-khan-tatars-linchpin_yt.mp4",
+      "yt_asset_id": 979313344,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Genghis_Khan_FullCartoon_WagonWheel_44s_Reel.mp4",
+      "cover_filename": "Genghis_Khan_FullCartoon_WagonWheel_44s_Cover.jpg",
+      "yt_filename": "Genghis_Khan_FullCartoon_WagonWheel_44s_YTShort.mp4"
     }
   ]
 }
