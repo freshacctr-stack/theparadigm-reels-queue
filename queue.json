@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:23:14.455Z",
+  "updated_at": "2026-12-31T17:24:27.171Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -308,6 +308,13 @@
       "figure": "Genghis Khan",
       "youtube_video_id": "cOQrN5YnweI",
       "moment_key": "genghis-khan-qiu-chuji-immortality",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-bukhara-mosque-speech",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -1773,6 +1780,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-04T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270102-01-genghis-khan-bukhara-mosque-speech",
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-bukhara-mosque-speech",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-02 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Genghis Khan rode into the great mosque of Bukhara and told the city he was the punishment of God.\r\n\r\nIt was February 1220. He asked if the building was the palace of the sultan. Then he climbed the pulpit and ordered food for his horses. Later he called the richest men of the city together and explained why he was there: if you had not sinned, God would not have sent me. The story comes from the Persian historian Juvayni, who wrote it down about forty years later, so historians still argue over the exact words.\r\n\r\nWhat would you have answered?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#GenghisKhan #Mongols #Bukhara #HistoryReels #TheParadigm",
+      "yt_title": "Genghis Khan Told a City He Was Its Punishment #shorts",
+      "yt_description": "Bukhara, 1220. The scene and the speech come from the Persian historian Juvayni, writing about forty years later. The quotes are shortened, and historians doubt the exact words.\n\nWatch the full story: https://youtu.be/cOQrN5YnweI\n\nSources: Ata-Malik Juvayni, The History of the World Conqueror (tr. J. A. Boyle).\n\n#GenghisKhan #Mongols #Bukhara #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270102-01-genghis-khan-bukhara-mosque-speech.mp4",
+      "release_asset_id": 979300304,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270102-01-genghis-khan-bukhara-mosque-speech_cover.jpg",
+      "cover_asset_id": 979302018,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270102-01-genghis-khan-bukhara-mosque-speech_yt.mp4",
+      "yt_asset_id": 979302129,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Genghis_Khan_FullCartoon_BukharaSpeech_45s_Reel.mp4",
+      "cover_filename": "Genghis_Khan_FullCartoon_BukharaSpeech_45s_Cover.jpg",
+      "yt_filename": "Genghis_Khan_FullCartoon_BukharaSpeech_45s_YTShort.mp4"
     }
   ]
 }
