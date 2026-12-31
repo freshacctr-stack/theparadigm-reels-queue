@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T16:48:19.129Z",
+  "updated_at": "2026-12-31T17:13:21.338Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -281,6 +281,13 @@
       "moment_key": "machiavelli-longcut-borgia-trap",
       "style": "longcut-documentary",
       "produced_at": "2026-12-26"
+    },
+    {
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-lost-grave",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
     }
   ],
   "items": [
@@ -1628,6 +1635,31 @@
       "yt_related_video_id": "WpcJ4JpU_gw",
       "yt_related_attached_at": "2026-12-28T00:55:46.460Z",
       "yt_related_attached_by": "attach_related_video"
+    },
+    {
+      "id": "reel-20270101-01-genghis-khan-lost-grave",
+      "figure": "Genghis Khan",
+      "youtube_video_id": "cOQrN5YnweI",
+      "moment_key": "genghis-khan-lost-grave",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 1,
+      "scheduled_local": "2027-01-01 18:00",
+      "timezone": "Europe/Berlin",
+      "caption": "Nobody has ever found the grave of Genghis Khan, and that was the plan.\r\n\r\nHe died in 1227 during a war, and his men took him home in secret. According to legend, they killed everyone they met on the road, and horses trampled the ground until no trace was left. Marco Polo even wrote down the words they supposedly said to their victims. Centuries later, scientists searched with satellites and radar, and thousands of volunteers helped scan the images. The grave is still missing.\r\n\r\nShould we keep looking, or leave him alone?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#GenghisKhan #Mongols #Archaeology #HistoryReels #TheParadigm",
+      "yt_title": "Why Nobody Can Find Genghis Khan's Grave #shorts",
+      "yt_description": "He died in 1227 and his grave has never been found. The killings on the road and the trampling horses come from later legends. The search with satellites and volunteers is real.\n\nWatch the full story: https://youtu.be/cOQrN5YnweI\n\nSources: Marco Polo, The Travels, book 1 (burial of the khans); National Geographic, Valley of the Khans project.\n\n#GenghisKhan #Mongols #Mystery #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-01-genghis-khan-lost-grave.mp4",
+      "release_asset_id": 979251754,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-01-genghis-khan-lost-grave_cover.jpg",
+      "cover_asset_id": 979252772,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-01-genghis-khan-lost-grave_yt.mp4",
+      "yt_asset_id": 979252841,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Genghis_Khan_FullCartoon_LostGrave_42s_Reel.mp4",
+      "cover_filename": "Genghis_Khan_FullCartoon_LostGrave_42s_Cover.jpg",
+      "yt_filename": "Genghis_Khan_FullCartoon_LostGrave_42s_YTShort.mp4"
     }
   ]
 }
