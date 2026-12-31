@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T17:44:23.768Z",
+  "updated_at": "2026-12-31T18:55:28.011Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -365,6 +365,13 @@
       "figure": "Julius Caesar",
       "youtube_video_id": "YmXNazt3fdo",
       "moment_key": "julius-caesar-et-tu-brute",
+      "style": "style4-fullscreen-cartoon",
+      "produced_at": "2026-12-31"
+    },
+    {
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-one-word-mutiny",
       "style": "style4-fullscreen-cartoon",
       "produced_at": "2026-12-31"
     }
@@ -2064,6 +2071,31 @@
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-07T00:00:00.000Z",
       "yt_related_attached": false
+    },
+    {
+      "id": "reel-20270107-02-julius-caesar-one-word-mutiny",
+      "figure": "Julius Caesar",
+      "youtube_video_id": "YmXNazt3fdo",
+      "moment_key": "julius-caesar-one-word-mutiny",
+      "style": "style4-fullscreen-cartoon",
+      "slot": 2,
+      "scheduled_local": "2027-01-08 01:00",
+      "timezone": "Europe/Berlin",
+      "caption": "In 47 BC, Julius Caesar lost control of his own army, and got it back with one word.\r\n\r\nHis veterans were owed money and wanted to go home. They marched on Rome and killed two senators on the way. They were sure Caesar could not fight his next war without them. So he agreed. He told them they were dismissed, and called them Quirites, citizens, instead of fellow soldiers. After years of marching with him, that hurt more than any punishment. They begged to be taken back.\r\n\r\nWould that word have worked on you?\r\n\r\n▶ See what happened next on YouTube: The Paradigm (@theparadigmw). Link in bio 🔗\r\n\r\n#JuliusCaesar #AncientRome #RomanArmy #HistoryReels #TheParadigm",
+      "yt_title": "Julius Caesar Ended a Mutiny With One Word #shorts",
+      "yt_description": "Appian, Plutarch and Cassius Dio describe the mutiny of 47 BC and how Julius Caesar answered it by calling his soldiers citizens. The dialogue in this video is shortened.\n\nWatch the full story: https://youtu.be/YmXNazt3fdo\n\nSources: Appian, Civil Wars 2.92-94; Plutarch, Caesar 51; Cassius Dio 42.52-55; Suetonius, Julius 70.\n\n#JuliusCaesar #AncientRome #RomanArmy #History #shorts",
+      "video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270107-02-julius-caesar-one-word-mutiny.mp4",
+      "release_asset_id": 979692304,
+      "cover_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270107-02-julius-caesar-one-word-mutiny_cover.jpg",
+      "cover_asset_id": 979693613,
+      "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270107-02-julius-caesar-one-word-mutiny_yt.mp4",
+      "yt_asset_id": 979693689,
+      "status": "queued",
+      "ig_media_id": null,
+      "published_at": null,
+      "video_filename": "Julius_Caesar_FullCartoon_OneWordMutiny_45s_Reel.mp4",
+      "cover_filename": "Julius_Caesar_FullCartoon_OneWordMutiny_45s_Cover.jpg",
+      "yt_filename": "Julius_Caesar_FullCartoon_OneWordMutiny_45s_YTShort.mp4"
     }
   ]
 }
