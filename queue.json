@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T15:53:09.727Z",
+  "updated_at": "2027-01-01T15:54:07.627Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1917,7 +1917,10 @@
       "yt_short_id": "XdJye8iKc34",
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-03T17:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "cOQrN5YnweI",
+      "yt_related_attached_at": "2027-01-01T15:54:03.125Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20270104-02-julius-caesar-artemidorus-note",
