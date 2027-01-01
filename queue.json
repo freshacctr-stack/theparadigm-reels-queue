@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T15:54:07.627Z",
+  "updated_at": "2027-01-01T15:54:57.230Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1856,7 +1856,10 @@
       "yt_short_id": "n2ScKy3YedM",
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-04T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "cOQrN5YnweI",
+      "yt_related_attached_at": "2027-01-01T15:54:52.957Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20270102-01-genghis-khan-bukhara-mosque-speech",
