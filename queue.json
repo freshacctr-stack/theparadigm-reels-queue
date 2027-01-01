@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T15:50:40.633Z",
+  "updated_at": "2027-01-01T15:51:30.727Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1792,7 +1792,10 @@
       "yt_short_id": "oGgFjoH0HHM",
       "yt_status": "scheduled",
       "yt_publish_at": "2027-01-02T00:00:00.000Z",
-      "yt_related_attached": false
+      "yt_related_attached": true,
+      "yt_related_video_id": "cOQrN5YnweI",
+      "yt_related_attached_at": "2027-01-01T15:51:26.470Z",
+      "yt_related_attached_by": "attach_related_video"
     },
     {
       "id": "reel-20270102-02-genghis-khan-jebe-arrow",
