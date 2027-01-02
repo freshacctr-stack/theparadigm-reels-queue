@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T20:33:13.816Z",
+  "updated_at": "2027-01-02T00:48:19.075Z",
   "known_youtube_videos": [
     "4MLLkbYCFro",
     "mSSNoqmYtpw",
@@ -1785,9 +1785,9 @@
       "cover_asset_id": 979269739,
       "yt_video_url": "https://github.com/freshacctr-stack/theparadigm-reels-queue/releases/download/reels-queue/reel-20270101-02-genghis-khan-begter-stolen-fish_yt.mp4",
       "yt_asset_id": 979269820,
-      "status": "queued",
-      "ig_media_id": null,
-      "published_at": null,
+      "status": "published",
+      "ig_media_id": "make:1798850899075",
+      "published_at": "2027-01-02T00:48:19.075Z",
       "video_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_Reel.mp4",
       "cover_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_Cover.jpg",
       "yt_filename": "Genghis_Khan_FullCartoon_StolenFish_44s_YTShort.mp4",
@@ -1797,7 +1797,9 @@
       "yt_related_attached": true,
       "yt_related_video_id": "cOQrN5YnweI",
       "yt_related_attached_at": "2027-01-01T15:51:26.470Z",
-      "yt_related_attached_by": "attach_related_video"
+      "yt_related_attached_by": "attach_related_video",
+      "ig_status": "published",
+      "ig_published_at": "2027-01-02T00:48:19.075Z"
     },
     {
       "id": "reel-20270102-02-genghis-khan-jebe-arrow",
